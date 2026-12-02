@@ -125,10 +125,11 @@ export const SidebarMarket: FC<SidebarMarketType> = ({ marketData }) => {
             <p className="text-sm italic pt-0 text-gray-500">
               * geschlossen: {marketData["closed-exc-readable"] ||
                 (!!marketData["closed-exc"]
-                  ? marketData["closed-exc"].split(",").map(
-                    (c: string) => c.substring(0, 6),
-                  )
-                  : "").join(", ")}
+                  ? marketData["closed-exc"]
+                      .split(",")
+                      .map((c: string) => c.substring(0, 6))
+                      .join(", ")
+                  : "")}
             </p>
           )}
         </MarketInfo>
