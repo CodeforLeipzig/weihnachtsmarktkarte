@@ -32,13 +32,24 @@ const parseJson = async (jsonFile) => {
     });
 };
 
+const csvField = (value) => {
+  if (value === null || value === undefined) return "";
+  const str = String(value);
+  // quote only when the field would otherwise break the ; separated format
+  // (Papa.parse reads quoted fields back correctly)
+  if (str.includes(";") || str.includes("\n") || str.includes("\r") || str.startsWith('"')) {
+    return '"' + str.replace(/"/g, '""') + '"';
+  }
+  return str;
+};
+
 const jsonToCsv = (data) => {
   const keys = Object.keys(data[0]);
   const lines = [];
   const header = keys.join(";");
   lines.push(header);
   for (var i = 0; i < data.length; i++) {
-    const line = keys.map((curr) => data[i][curr]).join(";");
+    const line = keys.map((curr) => csvField(data[i][curr])).join(";");
     lines.push(line);
   }
   return lines.reduce((prev, curr) => prev + "\n" + curr);

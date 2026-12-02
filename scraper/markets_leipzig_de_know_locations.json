@@ -2,6 +2,37 @@
   {
     "type": "feature",
     "properties": {
+      "name": "Leipziger Innenstadt",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-2026",
+      "street": "Markt",
+      "zipcode": "",
+      "city": ""
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.374693129488247,
+        51.340578550000004
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Barockschloss Störmthal",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-3",
+      "street": "Rosengang 3",
+      "zipcode": "04463",
+      "city": "Großpösna"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
       "name": "biocity Leipzig",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-in-der-bio-city",
       "street": "Deutscher Platz 5",
@@ -36,6 +67,54 @@
   {
     "type": "feature",
     "properties": {
+      "name": "Botanischer Garten",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffnung-im-advent",
+      "street": "Linnéstraße 1",
+      "zipcode": "04103",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.391405804762092,
+        51.32867415
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Alte Messe",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-winterzauber",
+      "street": "Straße des 18 Oktober",
+      "zipcode": "04103",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "TV-Club",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/kreativ-und-weihnachtsmarkt-im-tv-club",
+      "street": "Theresienstraße 2",
+      "zipcode": "04105",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.3796134,
+        51.358863
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
       "name": "",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtlich-winterlicher-floh-und-pflanzenmarkt-1",
       "street": "Theresienstraße 2",
@@ -45,6 +124,23 @@
     "geometry": {
       "type": "Point",
       "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Feinkost",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-1-20261205-1",
+      "street": "Karl-Liebknecht-Straße 36",
+      "zipcode": "04107",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.372920115922552,
+        51.32638005
+      ]
     }
   },
   {
@@ -84,6 +180,23 @@
   {
     "type": "feature",
     "properties": {
+      "name": "Hochschule für Grafik und Buchkunst",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-1",
+      "street": "Wächterstraße 11",
+      "zipcode": "04107",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.367862729319143,
+        51.33338583266172
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
       "name": "",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/dark-xmas-markt",
       "street": "Kurt-Masur-Platz 1",
@@ -95,6 +208,71 @@
       "coordinates": [
         12.379120977358145,
         51.33732765
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Marktplatz Innenstadt",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1",
+      "street": "Markt",
+      "zipcode": "04109",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.374693129488247,
+        51.340578550000004
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Eutritzscher Markt",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/eutritzscher-weihnachtsmarkt",
+      "street": "Eutritzscher Markt",
+      "zipcode": "04129",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.3855158,
+        51.3683809
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Diakonie Hospiz",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-im-leipziger-diakonie-hospiz",
+      "street": "Magnusstraße 13",
+      "zipcode": "04129",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Pöge-Haus",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/kunstweihnachtsmarkt-im-poege-haus-20261206-1",
+      "street": "Hedwigstraße 20",
+      "zipcode": "04135",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.403518984235774,
+        51.34751349240341
       ]
     }
   },
@@ -135,6 +313,23 @@
   {
     "type": "feature",
     "properties": {
+      "name": "Friedenskirche",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/adventsmarkt-2",
+      "street": "Kirchplatz 9",
+      "zipcode": "04155",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.368296286891194,
+        51.35849549943842
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
       "name": "",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/adventsmarkt-in-der-friedenskirche",
       "street": "Kirchplatz 9",
@@ -146,6 +341,23 @@
       "coordinates": [
         12.368296286891194,
         51.35849549943842
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Gohliser Schlösschen",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsduft-und-lichterglanz-eroeffnungsfeier-weihnachten-fuer-alle",
+      "street": "Menckestraße 23",
+      "zipcode": "04155",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.364272543167537,
+        51.3567302
       ]
     }
   },
@@ -204,6 +416,23 @@
     "type": "feature",
     "properties": {
       "name": "Budde-Haus",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/kulturweihnachtsmarkt-advent-unterm-ginkgobaum-20261211",
+      "street": "Lützowstraße 19",
+      "zipcode": "04157",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.373770817044264,
+        51.36376455
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Budde-Haus",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/advent-unterm-ginkgobaum-kulturweihnachtsmarkt-2",
       "street": "Lützowstraße 19",
       "zipcode": "04157",
@@ -248,6 +477,23 @@
       "coordinates": [
         12.280626073640347,
         51.3798625
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Philippus Ensemble",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/veganer-weihnachtsmarkt-philippus",
+      "street": "Aurelienstraße 54",
+      "zipcode": "04177",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.329398002457262,
+        51.33195125
       ]
     }
   },
@@ -305,6 +551,23 @@
   {
     "type": "feature",
     "properties": {
+      "name": "Felsenkeller",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126",
+      "street": "Karl-Heine-Straße 32",
+      "zipcode": "04229",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.338524469058852,
+        51.3328217
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
       "name": "",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/felsenkeller-weihnachtsmarkt-2025",
       "street": "Karl-Heine-Straße 32",
@@ -317,6 +580,20 @@
         12.338524469058852,
         51.3328217
       ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Bootsverleih Klingerweg",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261211",
+      "street": "Klingerweg 2",
+      "zipcode": "04229",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": null
     }
   },
   {
@@ -347,6 +624,23 @@
       "coordinates": [
         12.3301055,
         51.3255505
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Westkreuz / Heilandskirche Plagwitz",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/alternativer-adventsmarkt-1",
+      "street": "Weißenfelser Straße 16",
+      "zipcode": "04229",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.3396974,
+        51.3306668
       ]
     }
   },
@@ -418,6 +712,23 @@
   {
     "type": "feature",
     "properties": {
+      "name": "Pöge-Haus e.V.",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/kunst-weihnachtsmarkt",
+      "street": "Hedwigstr. 20",
+      "zipcode": "04315",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.403518984235774,
+        51.34751349240341
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
       "name": "Stadtgut Mölkau",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-im-stadtgut-moelkau",
       "street": "Kelbestraße 3",
@@ -435,6 +746,51 @@
   {
     "type": "feature",
     "properties": {
+      "name": "Emmauskirche Sellerhausen",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/sellerhaeuser-adventslicht-1",
+      "street": "Wurzner Straße 160",
+      "zipcode": "04318",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.427336693200154,
+        51.34325225
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Heilsarmee in Leipzig",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/paunsdorfer-weihnachtsmarkt",
+      "street": "Südblick 5A",
+      "zipcode": "04329",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Bärenfamilie Leipzig",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/winter-wonderland-tag-der-offenen-tuer",
+      "street": "Abtnaundorfer Str. 50a",
+      "zipcode": "04347",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
       "name": "Schloss Schönefeld",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-2025-am-schloss-schoenefeld",
       "street": "Zeumerstraße 1",
@@ -446,6 +802,74 @@
       "coordinates": [
         12.4068202,
         51.3596269
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Kirchenruine Wachau",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-11",
+      "street": "Kirchplatz 1",
+      "zipcode": "04416",
+      "city": "Markkleeberg"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.430313577910052,
+        51.27533665
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Torhaus Markkleeberg",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-9-20261205",
+      "street": "Kirchstraße 40",
+      "zipcode": "04416",
+      "city": "Markkleeberg"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.3894607903441,
+        51.277715799999996
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-im-schlosshof-am-torhaus-markkleeberg",
+      "street": "Kirchstraße 40",
+      "zipcode": "04416",
+      "city": "Markkleeberg"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.3894607903441,
+        51.277715799999996
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Rathausplatz Markkleeberg",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-rund-ums-eis-1",
+      "street": "Rathausplatz",
+      "zipcode": "04416",
+      "city": "Markkleeberg"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.3769892,
+        51.2803595
       ]
     }
   },
@@ -469,18 +893,43 @@
   {
     "type": "feature",
     "properties": {
-      "name": "",
-      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-im-schlosshof-am-torhaus-markkleeberg",
-      "street": "Kirchstraße 40",
-      "zipcode": "04416",
-      "city": "Markkleeberg"
+      "name": "Buchenweg",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-14",
+      "street": "Buchenweg",
+      "zipcode": "04420",
+      "city": "Markranstädt"
     },
     "geometry": {
       "type": "Point",
-      "coordinates": [
-        12.3894607903441,
-        51.277715799999996
-      ]
+      "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Schkeitbarer Straße",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-15",
+      "street": "Schkeitbarer Straße",
+      "zipcode": "04420",
+      "city": "Markranstädt"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Sportplatz Großlehna",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-13-20261211",
+      "street": "Sportplatz Großlehna",
+      "zipcode": "04420",
+      "city": "Markranstädt"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": null
     }
   },
   {
@@ -508,20 +957,6 @@
       "street": "Zur Schafhöhe ",
       "zipcode": "04435",
       "city": "Schkeuditz"
-    },
-    "geometry": {
-      "type": "Point",
-      "coordinates": null
-    }
-  },
-  {
-    "type": "feature",
-    "properties": {
-      "name": "Hafen Zwenkauer See",
-      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hafenweihnacht-am-zwenkauer-see",
-      "street": "An der Mole",
-      "zipcode": "04442",
-      "city": "Zwenckau"
     },
     "geometry": {
       "type": "Point",
@@ -598,6 +1033,37 @@
     "geometry": {
       "type": "Point",
       "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Hafen Zwenkauer See",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hafenweihnacht-am-zwenkauer-see",
+      "street": "An der Mole",
+      "zipcode": "04442",
+      "city": "Zwenckau"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Kap Zwenkau",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hafenweihnacht-1",
+      "street": "An der Mole 1",
+      "zipcode": "04442",
+      "city": "Zwenkau, Stadt"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.334048942485769,
+        51.23417845
+      ]
     }
   }
 ]

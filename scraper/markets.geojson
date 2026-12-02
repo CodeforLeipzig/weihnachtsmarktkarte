@@ -792,7 +792,7 @@
     "train": "Straßenbahn 1 oder 3, oder Bus 74 bis 'Elsterpassage'",
     "train_distance": 384,
     "short_distance": 1,
-    "rss_beschreibung": "Künstlerische oder kulinarische Verkaufsstände, Café mit selbstgemachtem Kuchen, Live-Musik und für Kinder: Basteln und Puppenspiel.",
+    "rss_beschreibung": "Ho Ho Ho - Unser „Alternativer Adventsmarkt“ findet auch in diesem Jahr wieder im Westkreuz/ Heilandskirche statt. Fühlen Sie sich eingeladen die Vielfalt dieser Veranstaltung zu genießen: Künstlerische oder kulinarische Verkaufsstände, Café mit selbstgemachtem Kuchen, Live-Musik und für Kinder: Basteln und viele weitere Überraschungen. Der Eintritt ist wie immer frei! Wir freuen uns auf Ihren Besuch!",
     "closed-exc-readable": null,
     "hours-exc-readable": ""
   },
@@ -990,7 +990,7 @@
     "train": "Straßenbahn 15 oder Bus 60 bis 'Leipzig, Ostplatz'",
     "train_distance": 518,
     "short_distance": 0,
-    "rss_beschreibung": "Werfen Sie auch im Winter einen Blick in die Gewächshäuser und basteln oder finden besondere, grüne Geschenke. Weihnachten steht vor der Tür und der Förderverein lässt auch dieses Jahr wieder den Garten im Advent glänzen. Mit alkoholfreien Punsch und hausgemachten Waffeln stimmen wir sie winterlich-botanisch ein und machen ausnahmsweise sogar die Gewächshaustüren auf. Diese Geschenke gibt's zu erwerben: HIGHLIGHT: Natürlich unsere exklusiven selbst-präparierten „Alten Falter“ aus unserer Schmetterlingsschau im dekorativem Holzrahmen; Gutscheine für Führungen, Eintritte und Jahreskarte; Artikel aus dem Verkaufssortiment unseres Shops; Glasbiotope in vielen verschiedenen Größen; Lokale Fruchtaufstriche, Fruchtleder und Liköre; Adventsbasteln für Kinder; Mit Geschenken aus dem Botanischen Garten machen Sie gleich mehreren eine Freude. Alle Einnahmen kommen dem Ausbau, dem Erhalt und Pflege des Gartens zugute. Sie sorgen für den Erhalt der Artenvielfalt und geben unseren Gärtner:innen die finanzielle Freiheit, wirklich alles aus den Sammlungen rauszuholen.",
+    "rss_beschreibung": "Weihnachten steht vor der Tür und der Förderverein lässt wieder den Botanischen Garten im Advent glänzen. Mit alkoholfreien Punsch und hausgemachten Waffeln stimmen wir winterlich-botanisch auf die Adventszeit ein und machen ausnahmsweise die Gewächshaustüren auf.Mit Geschenken aus dem Botanischen Garten machen Sie gleich mehreren eine Freude. Alle Einnahmen kommen dem Ausbau, dem Erhalt und Pflege des Gartens zugute. Sie sorgen für den Erhalt der Artenvielfalt und geben unseren Gärtner/-innen die finanzielle Freiheit, wirklich alles aus den Sammlungen rauszuholen. Wir freuen uns auf einen schönen Advents-Samstag.Kostenfrei, ohne AnmeldungFörderkreis des Botanischen Gartens der Universität Leipzig e. V.",
     "closed-exc-readable": "",
     "hours-exc-readable": ""
   },
@@ -1318,7 +1318,7 @@
     "lat": 51.2803595,
     "lng": 12.3769892,
     "rss_titel": "Weihnachtsmarkt",
-    "rss_beschreibung": "Weihnachtsmarkt auf dem Rathausplatz Markkleeberg mit verschienden Programmpunkten von Kinderdisco bis Paartanz und der Weihnachtsmann kommt natürlich vorbei.https://weihnachtsmarkt-rund-ums-eis.jimdosite.com/",
+    "rss_beschreibung": "Weihnachtsmarkt auf dem Rathausplatz Markkleeberg mit verschiedenen Programmpunkten von Kinderdisco bis Paartanz und der Weihnachtsmann kommt natürlich vorbei.",
     "immer-kostenlos": 1,
     "barrierefrei": "unbekannt",
     "Mo": 0,
@@ -1390,7 +1390,7 @@
     "train": "Straßenbahn 10 oder 11 bis 'Leipzig, Südplatz'",
     "train_distance": 168,
     "short_distance": 1,
-    "rss_beschreibung": "Der Weihnachtsmarkt auf der Feinkost begeistert jedes Jahr wieder mit seiner besonderen Atmosphäre und einer wunderbaren Auswahl an schönen und einzigartigen Produkten. Ob Porzellan, Keramik und Schmuck, Gestricktes und Gehäkeltes, künstlerische Grafiken oder Zeichnungen – zahlreiche Kunsthandwerker/-innen und Händler/-innen bieten ihre kreativen Unikate an. Wer etwas Außergewöhnliches für Weihnachten sucht, wird bei uns sicherlich fündig werden.Nach dem Rundgang kann man sich mit burmesischem Essen, koreanischem Corn Dog, leckeren Crêpes sowie veganen und vegetarischen Köstlichkeiten stärken. Oder man macht es sich am Grill gemütlich und genießt unter den funkelnden Weihnachtslichtern der Feinkost einen Glühwein oder heißen Saft.Samstag: 11 – 20 Uhr Sonntag: 11 – 18 Uhrhttps://feinkostgenossenschaft.de"
+    "rss_beschreibung": "Der Weihnachtsmarkt auf dem Gelände der Feinkost in Leipzig, einem ehemaligen Brauereiareal, begeistert mit seiner besonderen Atmosphäre und einer wunderbaren Auswahl an einzigartigen Produkten. Ob Porzellan, Keramik und Schmuck, Gestricktes und Gehäkeltes, künstlerische Grafiken oder Zeichnungen – zahlreiche Kunsthandwerker/-innen und Händler/-innen bieten ihre kreativen Unikate an. Wer etwas Außergewöhnliches für Weihnachten sucht, wird fündig werden. Nach dem Rundgang kann man sich mit burmesischem Essen, koreanischem Corn Dog, leckeren Crêpes sowie veganen und vegetarischen Köstlichkeiten stärken. Oder man macht es sich am Grill gemütlich und genießt unter den funkelnden Weihnachtslichtern der Feinkost einen Glühwein oder heißen Saft.Samstag: 11 bis 20 UhrSonntag: 11 bis 18 UhrEintritt ist frei."
   },
   "geometry": {
     "type": "Point",
@@ -2105,7 +2105,7 @@
     "veranstalter": "Schlosskirche Lützschena",
     "oeffnungszeiten": "14:00-18:00",
     "email": null,
-    "w3": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/adventsmarkt-an-der-schlosskirche-2",
+    "w3": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/adventsmarkt-an-der-schlosskirche-1",
     "bemerkungen": "<a class='text-sm underline' target='blank' href='http://www.luetzschena-stahmeln.de/termine/anzeigen.php'>Offizielle Seite</a>",
     "lat": 51.3798625,
     "lng": 12.280626073640347,
@@ -3720,7 +3720,7 @@
     "lat": 51.34751349240341,
     "lng": 12.403518984235774,
     "rss_titel": "ArtMarkt",
-    "rss_beschreibung": "Der ArtMarkt bringt Künstler*innen und Kreative aus Leipzig und der Region zusammen und schafft einen offenen Raum für Austausch, Begegnung und den Kauf einzigartiger Kunstwerke. Stöbert durch die vielfältigen Stände und entdeckt besondere Schätze: Keramik, Schmuck, Textilkunst, Drucke, Gemälde und vieles mehr. Ob ihr lokale Kunstschaffende unterstützen oder einfach die kreative Atmosphäre genießen möchtet – kommt vorbei und erlebt Leipzigs Kreativszene von ihrer besten Seite!",
+    "rss_beschreibung": "Dann ist der Kunstweihnachtsmarkt im Grafischen Viertel das Richtige!Am 1. Advent und 2. Advent lädt der Kunst-Weihnachtsmarkt ein, kunsthandwerkliche Stände bei gemütlicher Atmosphäre zu entdecken.weihnachtsmarkt@poege-haus.dePöge-Haus e. V. https://www.xn--pge-haus-n4a.de/de/",
     "immer-kostenlos": 1,
     "Mo": 0,
     "Di": 0,

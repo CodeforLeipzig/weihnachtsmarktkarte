@@ -1,113 +1,51 @@
 const cheerio = require("cheerio");
 const fs = require("fs");
 
+const BASE = "https://www.leipzig.de";
+const LISTING_URL =
+  BASE + "/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte/";
+const UA = { "User-Agent": "Mozilla/5.0 (compatible; WeihnachtsmarktkarteScraper/2.0)" };
+
 const getHtml = async (url) => {
-  const res = await fetch(url);
+  const res = await fetch(url, { headers: UA });
   return res.text();
 };
 
-const handleDetails = (content) => {
-  const adaptedContent = content.substring(
-    content.indexOf("<body"),
-    content.length,
-  );
-  const $ = cheerio.load("<html>" + adaptedContent);
-  const ical = $(".calendar-link > a").first();
-  const time = $(".event-info-card-infos > .time > dd > time");
-  const location = $(".event-info-card-infos > div > dd");
-  const description = $(".event-detail-grid-text > p")?.text()?.trim();
-  const otherDates = $(".link_intern")
-    .map(function () {
-      let otherDate = $(this).find(".d-inline-block").text().trim().replaceAll("\n", "").replaceAll("  ", " ");
-      while (otherDate.indexOf("  ") >= 0) {
-        otherDate = otherDate.replaceAll(" ", "");
-      }
-      return $(this)
-        .map(function () {
-          return {
-            date: otherDate,
-            link: "https://www.leipzig.de" + $(this).attr("href"),
-          };
-        })
-        .toArray();
-    })
-    .toArray();
-  const locationSection = $(".event-info-card-infos > div[2] > dd").first();
-  const address = location.find("p > .address")
-    .text()
-    .trim()
-    .split(" 04");
-  const street = address[0].split("\n")[0];
-  const zipcode = address[1] && "04" + address[1].split(" ")[0];
-  const city = address[1] && address[1].split(" ")[1];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-  return {
-    name: $(".event-title").text().trim(),
-    date: time.first().text().trim(),
-    time: time.last().text().trim(),
-    location: location.text().trim(),
-    description,
-    ical: "https://www.leipzig.de" + ical.attr("href"),
-    otherDates,
-    location: {
-      name: location.find("dd > span").text().trim(),
-      street,
-      zipcode,
-      city,
-      w3c: locationSection.find("a").attr("href")?.trim(),
-    },
-  };
+// ---------- date helpers ----------
+const parseDate = (str) => {
+  if (!str) return null;
+  const segments = str.split(".");
+  const year = segments[2];
+  const fullYear = year && year.length === 2 ? `20${year}` : year;
+  const d = new Date(Number(fullYear), Number(segments[1]) - 1, Number(segments[0]));
+  return isNaN(d.getTime()) ? null : d;
 };
 
-const scrape = async (content) => {
-  const $ = cheerio.load(content);
-  const events = $(".event-card > a");
-
-  const config = events
-    .map(function () {
-      const iconText = $(this).find("a > .event-card-body > div > .icon-text");
-      const time = iconText.find(".icon").next();
-      const eventDate = time
-        .text()
-        .trim()
-        .split(" - ").map(t => t.trim());
-      const location = iconText.next().find(".icon").next();
-      return {
-        url: "https://www.leipzig.de" + $(this).attr("href").trim(),
-        from: eventDate[0].trim().split("\n")[0],
-        to: eventDate[1]?.trim().split("\n")[0],
-        location: location.text().trim(),
-        summary: $(this).find(".event-card-body > h3").first().text().trim(),
-      };
-    })
-    .toArray();
-
-  Promise.all(
-    config.map(async (c) => {
-      const details = await getHtml(c.url).then((c) => handleDetails(c));
-      return {
-        ...c,
-        details,
-      };
-    }),
-  ).then((c) => {
-    const configObj = {
-      markets: c,
-    };
-    fs.writeFileSync(
-      "./markets_leipzig_de.json",
-      JSON.stringify(configObj, null, 2),
-      "utf-8",
-    );
-  });
+const formatDate = (dt) => {
+  if (!dt || isNaN(dt.getTime())) return null;
+  const dayStr = ("0" + dt.getDate()).slice(-2);
+  const monthStr = ("0" + (dt.getMonth() + 1)).slice(-2);
+  const yearStr = ("" + dt.getFullYear()).slice(-2);
+  return `${dayStr}.${monthStr}.${yearStr}`;
 };
 
+// "13:30 Uhr" / "9:05" -> "13:30" / "09:05"
+const normTime = (t) => {
+  if (!t) return null;
+  const m = String(t).match(/(\d{1,2}):(\d{2})/);
+  return m ? ("0" + m[1]).slice(-2) + ":" + m[2] : null;
+};
+
+// ---------- street helpers ----------
 const streetMappings = {
   "Eisenacher Straße 72": "Eisenacher Str. 72",
   "Menckestr. 23": "Menckestraße 23",
+  "Menckestraße 23": "Menckestraße 23",
   "Aurelienstr. 54": "Aurelienstraße 54",
   "Nikolai-Rumjanzew-Straße 100 (Zufahrt Schönauer Straße)":
-  "Nikolai-Rumjanzew-Straße 100",
+    "Nikolai-Rumjanzew-Straße 100",
   "Kochstr. 132": "Kochstraße 132",
   "Vollhardtstr. 16": "Vollhardtstraße 16",
   "Park Miltitz": "Geschwister-Scholl-Str. 8a",
@@ -117,298 +55,420 @@ const streetMappings = {
   "Marktplatz Markranstädt": "Marktplatz 1",
   "Marktplatz Taucha": "Marktplatz Taucha",
   "Leipziger Innenstadt": "Markt",
+  "Marktplatz Innenstadt": "Markt",
   "Lauersche Str. ": "Kees'scher Park 1",
   "Zwenkauer See": "An der Mole 1",
+  "Kap Zwenkau": "An der Mole 1",
   "Marktplatz Liebertwolkwitz": "Markt 11",
   "Thaerstr. 39": "Thaerstraße 39",
 };
 
 const resolveStreet = (street, name) => {
-  return streetMappings[street] || streetMappings[name] || street;
+  return (
+    streetMappings[street] || streetMappings[name] || street || name || ""
+  );
 };
 
-const getUniqueLocations = () => {
-  const config = require("./markets_leipzig_de.json").markets;
-  const knownLocations = require("./markets_wmf.json");
+const normStreet = (s) =>
+  (s || "")
+    .toLowerCase()
+    .replace(/straße/g, "str")
+    .replace(/ß/g, "ss")
+    .replace(/\./g, "")
+    .replace(/\s+/g, " ")
+    .trim();
 
-  const groupBy = (data, keyFun, valueFun) =>
+// ---------- listing page ----------
+const parseListing = (content) => {
+  const $ = cheerio.load(content);
+  const cards = $(".event-card")
+    .map(function () {
+      const a = $(this).find("h3 a[href], a[href*='eventsingle']").first();
+      const href = a.attr("href");
+      if (!href) return null;
+      const summary = $(this).find("h3").first().text().trim();
+      const iconTexts = $(this)
+        .find(".icon-text")
+        .map(function () {
+          return $(this).text().replace(/\s+/g, " ").trim();
+        })
+        .toArray();
+      const dateText = iconTexts.find((t) => /\d{2}\.\d{2}\.\d{4}/.test(t)) || "";
+      const dates = dateText.match(/\d{2}\.\d{2}\.\d{4}/g) || [];
+      const rawTimes = dateText.match(/\d{1,2}:\d{2}/g) || [];
+      const times = rawTimes.map(normTime);
+      const locationText = iconTexts.find((t) => !/\d{2}\.\d{2}\.\d{4}/.test(t)) || "";
+      const location = locationText.replace(/^location_on\s*/, "").trim();
+      return {
+        url: BASE + href.trim(),
+        summary,
+        from: dates[0] ? formatDate(parseDate(dates[0])) : null,
+        to: dates[1] ? formatDate(parseDate(dates[1])) : dates[0] ? formatDate(parseDate(dates[0])) : null,
+        timeFrom: times[0] || null,
+        timeTo: times[1] || null,
+        location,
+      };
+    })
+    .toArray()
+    .filter((c) => !!c);
+  // dedupe by url
+  const seen = new Set();
+  return cards.filter((c) => (seen.has(c.url) ? false : seen.add(c.url)));
+};
+
+// ---------- detail page ----------
+const handleDetails = (content, url) => {
+  const $ = cheerio.load(content);
+  const info = $(".event-info-card-infos").first();
+
+  let dateFrom = null, dateTo = null, timeFrom = null, timeTo = null;
+  info.find("div.time").each(function () {
+    const label = $(this).find("dt").first().text().trim().toLowerCase();
+    const times = $(this)
+      .find("dd time")
+      .map(function () {
+        return normTime($(this).text().trim());
+      })
+      .toArray()
+      .filter(Boolean);
+    const rawTimes = $(this)
+      .find("dd time")
+      .map(function () {
+        return $(this).text().trim();
+      })
+      .toArray();
+    if (!rawTimes.length) return;
+    if (label.startsWith("datum")) {
+      const dates = rawTimes.filter((t) => /\d{2}\.\d{2}\.\d{4}/.test(t));
+      dateFrom = dates[0] || rawTimes[0];
+      dateTo = dates.length > 1 ? dates[dates.length - 1] : dateFrom;
+    } else if (label.startsWith("uhrzeit")) {
+      timeFrom = times[0] || null;
+      timeTo = times.length > 1 ? times[times.length - 1] : null;
+    }
+  });
+  // fallback: any time elements directly under the info card
+  if (!dateFrom) {
+    const all = info.find("dd time").map(function () { return $(this).text().trim(); }).toArray();
+    if (all.length) {
+      const dates = all.filter((t) => /\d{2}\.\d{2}\.\d{4}/.test(t));
+      const clock = all.map(normTime).filter(Boolean);
+      dateFrom = dates[0] || null;
+      dateTo = dates.length > 1 ? dates[dates.length - 1] : dateFrom;
+      if (clock.length) { timeFrom = clock[0]; timeTo = clock.length > 1 ? clock[clock.length - 1] : null; }
+    }
+  }
+
+  let locName = "", street = "", zipcode = "", city = "";
+  const ortDiv = info
+    .find("div")
+    .filter(function () {
+      return $(this).find("dt").first().text().trim().toLowerCase() === "ort";
+    })
+    .first();
+  const locDd = ortDiv.find("dd").first();
+  locName =
+    locDd.find("> span").first().text().trim() ||
+    locDd.find("> a > span").first().text().trim() ||
+    locDd.children().first().text().trim();
+  const addressText = locDd.find(".address").first().text().replace(/\s+/g, " ").trim();
+  let m = addressText.match(/^(.*?)\s+(\d{5})\s+(.+)$/);
+  if (m && m[1].trim().length > 0) {
+    street = m[1].trim();
+    zipcode = m[2];
+    city = m[3].trim();
+  } else {
+    m = addressText.match(/^(\d{5})\s+(.+)$/);
+    if (m) {
+      street = "";
+      zipcode = m[1];
+      city = m[2].trim();
+    } else {
+      street = addressText;
+    }
+  }
+
+  const description = $(".event-detail-grid-text")
+    .first()
+    .find("p")
+    .map(function () { return $(this).text(); })
+    .toArray()
+    .join("")
+    .trim();
+
+  const ical = $(".calendar-link > a").first().attr("href");
+
+  const otherDates = $(".link_intern")
+    .map(function () {
+      const text = $(this).text().replace(/\s+/g, " ").trim();
+      const href = $(this).attr("href");
+      const dates = text.match(/\d{2}\.\d{2}\.\d{4}/g) || [];
+      return {
+        date: dates[0] ? formatDate(parseDate(dates[0])) : text,
+        dateTo: dates[1] ? formatDate(parseDate(dates[1])) : null,
+        link: href ? BASE + href : null,
+      };
+    })
+    .toArray();
+
+  return {
+    name: $(".event-title").first().text().trim(),
+    date: dateFrom ? formatDate(parseDate(dateFrom)) : null,
+    dateTo: dateTo ? formatDate(parseDate(dateTo)) : null,
+    timeFrom,
+    timeTo,
+    location: { name: locName, street, zipcode, city },
+    description,
+    ical: ical ? BASE + ical : null,
+    otherDates,
+  };
+};
+
+// ---------- scrape everything ----------
+const scrape = async () => {
+  console.log("Fetching listing:", LISTING_URL);
+  const listing = parseListing(await getHtml(LISTING_URL));
+  console.log("Event cards found:", listing.length);
+
+  const markets = [];
+  const queue = [...listing];
+  const worker = async () => {
+    while (queue.length) {
+      const card = queue.shift();
+      try {
+        const html = await getHtml(card.url);
+        await sleep(200);
+        const details = handleDetails(html, card.url);
+        markets.push({
+          url: card.url,
+          summary: card.summary,
+          from: card.from,
+          to: card.to,
+          timeFrom: card.timeFrom,
+          timeTo: card.timeTo,
+          location: card.location,
+          details,
+        });
+      } catch (e) {
+        console.log("FAILED", card.url, e.message);
+        markets.push({ ...card, details: null });
+      }
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, worker));
+  // keep listing order: markets arrive via shared queue, so restore it
+  const order = new Map(listing.map((c, i) => [c.url, i]));
+  markets.sort((a, b) => (order.get(a.url) ?? 0) - (order.get(b.url) ?? 0));
+
+  fs.writeFileSync(
+    "./markets_leipzig_de.json",
+    JSON.stringify({ markets }, null, 2),
+    "utf-8",
+  );
+  console.log("Wrote markets_leipzig_de.json with", markets.length, "markets");
+  return markets;
+};
+
+// ---------- unique locations with known coordinates ----------
+// Merges the freshly scraped locations into the existing known-locations
+// resource so that coordinates of past events are preserved and new
+// locations are appended.
+const getUniqueLocations = (markets) => {
+  let knownLocations = [];
+  try {
+    knownLocations = JSON.parse(
+      fs.readFileSync("./markets_leipzig_de_know_locations.json", "utf-8"),
+    );
+  } catch (e) {
+    console.log("No existing know-locations file:", e.message);
+  }
+  const wmf = JSON.parse(fs.readFileSync("./markets_wmf.json", "utf-8"));
+
+  const resolveCoords = (url, street) => {
+    // 1) by event url in the known-locations resource
+    const byUrl = knownLocations.find((k) => k.properties.url === url);
+    if (byUrl && byUrl.geometry?.coordinates) return byUrl.geometry.coordinates;
+    // 2) by street in markets_wmf.json
+    const found = wmf.filter((w) => normStreet(w.strasse) === normStreet(street) && w.lat && w.lng);
+    if (found.length > 0) return [found[0].lng, found[0].lat];
+    // 3) by street in the known-locations resource
+    const byStreet = knownLocations.find(
+      (k) => normStreet(k.properties.street) === normStreet(street) && k.geometry?.coordinates,
+    );
+    if (byStreet) return byStreet.geometry.coordinates;
+    // 4) keep whatever the resource had for this url (may be null)
+    if (byUrl) return byUrl.geometry?.coordinates || null;
+    return null;
+  };
+
+  const scraped = markets.filter((m) => m.details);
+  const groupBy = (data, keyFun) =>
     data.reduce((acc, curr) => {
       const key = keyFun(curr);
-      const value = valueFun(curr);
-      const valueList = acc[key] || [];
-      if (
-        valueList.filter((v) => v.properties.name == value.name).length == 0
-      ) {
-        valueList.push(value);
-      }
-      acc[key] = valueList;
+      const list = acc[key] || [];
+      if (!list.find((v) => v.url === curr.url)) list.push(curr);
+      acc[key] = list;
       return acc;
     }, {});
 
   const keyFun = (l) =>
-    l.details.location.city +
+    (l.details?.location?.city || "") +
     "__" +
-    l.details.location.zipcode +
+    (l.details?.location?.zipcode || "") +
     "__" +
-    resolveStreet(l.details.location.street, l.details.location.name);
+    normStreet(resolveStreet(l.details?.location?.street, l.details?.location?.name));
 
-  const resolveKnownLocationCoords = (o) => {
-    const found = knownLocations.filter(
-      (l) =>
-        /*l.w3 === o.url,*/ /*||*/ l.strasse ===
-        resolveStreet(o.details?.location?.street, o.details?.location?.name),
-    );
-    const loc = found.length > 0 ? found[0] : null;
-    return loc && [loc.lng, loc.lat];
-  };
+  const locs = groupBy(scraped, keyFun);
+  const features = [];
+  for (const key of Object.keys(locs).sort()) {
+    const l = locs[key][0];
+    const street = resolveStreet(l.details?.location?.street, l.details?.location?.name);
+    features.push({
+      type: "feature",
+      properties: {
+        name: l.details?.location?.name || l.location || "",
+        url: l.url,
+        street,
+        zipcode: l.details?.location?.zipcode || "",
+        city: l.details?.location?.city || "",
+      },
+      geometry: {
+        type: "Point",
+        coordinates: resolveCoords(l.url, street),
+      },
+    });
+  }
 
-  const valueFun = (l) => ({
-    type: "feature",
-    properties: {
-      name: l.details.location.name,
-      url: l.url,
-      street: resolveStreet(
-        l.details?.location.street,
-        l.details.location.name,
-      ),
-      zipcode: l.details.location.zipcode || l.details.street?.split(" ")[0],
-      city: l.details.location.city || l.details.street?.split(" ")[1],
-    },
-    geometry: {
-      type: "Point",
-      coordinates: resolveKnownLocationCoords(l),
-    },
-  });
+  // merge: keep old entries whose url is not in the fresh scrape (past events)
+  const freshUrls = new Set(features.map((f) => f.properties.url));
+  const kept = knownLocations.filter((k) => !freshUrls.has(k.properties.url));
+  const merged = [...features, ...kept].sort((a, b) =>
+    (a.properties.city + "__" + a.properties.zipcode + "__" + normStreet(a.properties.street))
+      .localeCompare(b.properties.city + "__" + b.properties.zipcode + "__" + normStreet(b.properties.street)),
+  );
 
-  const locs = groupBy(config, keyFun, valueFun);
-  const sortedKeys = Object.keys(locs).sort();
-  const sortedFeatures = [];
-  sortedKeys.forEach((element) => {
-    sortedFeatures.push(locs[element][0]);
-  });
   fs.writeFileSync(
     "./markets_leipzig_de_know_locations.json",
-    JSON.stringify(sortedFeatures, null, 2),
+    JSON.stringify(merged, null, 2),
     "utf-8",
   );
+  console.log(
+    "Wrote markets_leipzig_de_know_locations.json with",
+    merged.length,
+    "locations (",
+    features.length,
+    "fresh,",
+    kept.length,
+    "kept from before)",
+  );
+  return merged;
 };
 
-const updateDescription = () => {
-  const existing = require("./markets_wmf.json");
-  const leipzigde = require("./markets_leipzig_de.json").markets;
-  for (market of leipzigde) {
-    const found = existing.filter((exist) =>
-      exist.strasse == resolveStreet(
-        market.details?.location.street,
-        market.details.location.name,
-      )
+// ---------- update markets_wmf.json ----------
+// Conservative update: the leipzig.de listing only shows *upcoming* events,
+// so dates/hours in the CSV are hand-curated and must not be rebuilt from a
+// partial scrape. We refresh descriptions and leipzig.de event links (w3),
+// and fill in von/bis only when missing.
+const updateWmf = (markets) => {
+  const wmf = JSON.parse(fs.readFileSync("./markets_wmf.json", "utf-8"));
+  const scraped = markets.filter((m) => m.details && m.details.location);
+
+  const isLeipzigDeUrl = (u) => (u || "").includes("www.leipzig.de/");
+
+  const findMatches = (entry) => {
+    // strongest signal: w3 already points to a leipzig.de event page
+    const w3 = (entry.w3 || "").trim();
+    const byUrl = isLeipzigDeUrl(w3) ? scraped.filter((s) => s.url === w3) : [];
+    const street = resolveStreet(entry.strasse, entry.name);
+    const byStreet = scraped.filter(
+      (s) =>
+        normStreet(resolveStreet(s.details.location.street, s.details.location.name)) ===
+        normStreet(street),
     );
-    if (found.length > 0) {
-      for (elem of found) {
-        elem.w3 = market.url;
-        elem.rss_beschreibung = market.details?.description;
-      }
+    const merged = [...byUrl];
+    for (const s of byStreet) {
+      if (!merged.find((x) => x.url === s.url)) merged.push(s);
     }
+    return merged;
+  };
+
+  let updated = 0;
+  const unmatchedWmf = [];
+  for (const entry of wmf) {
+    const matches = findMatches(entry);
+    if (!matches.length) {
+      unmatchedWmf.push(entry.id + " " + entry.name);
+      continue;
+    }
+    updated++;
+
+    // description: prefer the event matching the current w3 url, else the first
+    // listed match; only overwrite when that event actually has a description
+    const w3 = (entry.w3 || "").trim();
+    const best = matches.find((m) => m.url === w3) || matches[0];
+    if (best.details.description && best.details.description.trim().length > 0) {
+      entry.rss_beschreibung = best.details.description.trim();
+    }
+
+    // w3: refresh only leipzig.de event links (never clobber curated official sites)
+    if (!w3 || isLeipzigDeUrl(w3)) {
+      entry.w3 = matches.find((m) => m.url === w3)?.url || best.url;
+    }
+
+    // von/bis: fill only when missing (dates are curated for the season)
+    const froms = matches.map((m) => m.details.date).filter(Boolean).sort();
+    const tos = matches.map((m) => m.details.dateTo || m.details.date).filter(Boolean).sort();
+    if (!entry.von && froms.length) entry.von = froms[0];
+    if (!entry.bis && tos.length) entry.bis = tos[tos.length - 1];
   }
-  fs.writeFileSync(
-    "./markets_wmf.json",
-    JSON.stringify(existing, null, 2),
-    "utf-8",
-  );
+
+  fs.writeFileSync("./markets_wmf.json", JSON.stringify(wmf, null, 2), "utf-8");
+  console.log("Updated", updated, "of", wmf.length, "markets_wmf entries");
+
+  // scraped events that did not match any existing wmf row (new market candidates)
+  const matchedUrls = new Set();
+  for (const entry of wmf) {
+    for (const m of findMatches(entry)) matchedUrls.add(m.url);
+  }
+  const newCandidates = scraped.filter((s) => !matchedUrls.has(s.url));
+  console.log("\nScraped events without an existing wmf row (" + newCandidates.length + "):");
+  for (const s of newCandidates) {
+    console.log(
+      " -",
+      s.details.name,
+      "|",
+      resolveStreet(s.details.location.street, s.details.location.name),
+      s.details.location.zipcode,
+      s.details.location.city,
+      "|",
+      s.details.date,
+      s.details.dateTo ? "- " + s.details.dateTo : "",
+      "|",
+      s.url,
+    );
+  }
+  console.log("\nwmf rows without a leipzig.de match (" + unmatchedWmf.length + ") - mostly past events no longer listed");
 };
 
 const findMissingDescriptions = () => {
-  const existing = require("./markets_wmf.json");
+  const existing = JSON.parse(fs.readFileSync("./markets_wmf.json", "utf-8"));
   const found = existing.filter(
-    (exist) =>
-      !exist.rss_beschreibung || exist.rss_beschreibung.trim().length === 0,
+    (exist) => !exist.rss_beschreibung || exist.rss_beschreibung.trim().length === 0,
   );
   if (found.length > 0) {
-    for (elem of found) {
-      console.log(`missing description for: ${elem.name}`);
-    }
+    console.log("\nMissing descriptions:");
+    for (const elem of found) console.log(" -", elem.id, elem.name);
   }
 };
 
-const parseDate = (str) => {
-  const segments = str.split(".");
-  const year = segments[2];
-  return new Date(
-    (year && year.length && year.length == 2) ? `20${year}` : year,
-    Number(segments[1]) - 1,
-    segments[0],
-  );
-};
-const formatDate = (dt) => {
-  if (dt.getDate) {
-    const dayStr = ("0" + dt.getDate()).slice(-2);
-    const monthStr = ("0" + (dt.getMonth() + 1)).slice(-2);
-    const yearStr = ("" + dt.getYear()).slice(-2);
-    return `${dayStr}.${monthStr}.${yearStr}`;
-  } else {
-  return `${dt}`;
-  }
+const main = async () => {
+  const markets = await scrape();
+  getUniqueLocations(markets);
+  updateWmf(markets);
+  findMissingDescriptions();
 };
 
-const updateFromToDates = () => {
-  const existing = require("./markets_wmf.json");
-  const leipzigde = require("./markets_leipzig_de.json").markets;
-  for (market of leipzigde) {
-    const splitted = market.details?.date?.split("-");
-    const marketFromDate = (splitted && splitted.length > 0) &&
-      parseDate(splitted[0].trim());
-    const marketToDate = (splitted && splitted.length > 1) &&
-      parseDate(splitted[1].trim());
-    const found = existing.filter((exist) =>
-      exist.strasse == resolveStreet(
-        market.details?.location.street,
-        market.details.location.name,
-      )
-    );
-    if (found.length > 0) {
-      for (elem of found) {
-        const bis = elem.bis && parseDate(elem.bis);
-        if (!bis || bis < new Date(2025, 10, 1) || marketToDate > bis) {
-          elem.bis = formatDate(marketToDate);
-        }
-        const von = elem.von && parseDate(elem.von);
-        if (!von || von < new Date(2025, 10, 1) || marketFromDate < von) {
-          elem.von = formatDate(marketFromDate);
-        }
-      }
-    }
-  }
-  fs.writeFileSync(
-    "./markets_wmf.json",
-    JSON.stringify(existing, null, 2),
-    "utf-8",
-  );
-};
-
-const updateWeekDays = () => {
-  const existing = require("./markets_wmf.json");
-  const leipzigde = require("./markets_leipzig_de.json").markets;
-  const weekDayNames = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
-  const minDate = (dates) =>
-    dates && dates.length > 0 &&
-    dates.reduce((prev, curr) => prev.localeCompare(curr) > 0 ? curr : prev);
-  const maxDate = (dates) =>
-    (dates && dates.length > 0)
-      ? dates.reduce((prev, curr) => prev.localeCompare(curr) < 0 ? curr : prev)
-      : "23:59";
-  const mostFreqDates = (dates) => {
-    const map = dates.reduce(
-      (acc, e) => {
-        acc[e] = (acc[e] || 0) + 1;
-        return acc;
-      },
-      {},
-    );
-    const keys = Object.keys(map);
-    const maxOccurKey = keys && keys.length > 0 &&
-      keys.reduce((prev, curr) => map[prev] < map[curr] ? curr : prev);
-    const maxOccur = map[maxOccurKey];
-    console.log(`${keys}: ${maxOccur} - ${map}`);
-    return maxOccur && keys.filter((key) => map[key] === maxOccur);
-  };
-  const allDatesBetween = (startDateStr, endDateStr) => {
-    const dates = [];
-    const dateMove = parseDate(startDateStr);
-    const endDate = parseDate(endDateStr);
-    while (dateMove <= endDate) {
-      var strDate = formatDate(dateMove);
-      dates.push(strDate);
-      dateMove.setDate(dateMove.getDate() + 1);
-    }
-    return dates;
-  };
-  for (market of existing) {
-    const days = {};
-    const weekdaysList = {};
-    const found = leipzigde.filter((exist) =>
-      market.strasse == resolveStreet(
-        exist.details?.location.street,
-        exist.details.location.name,
-      )
-    );
-    if (found.length > 0) {
-      for (elem of found) {
-        const marketDateRaw = elem.details?.date;
-        const date = parseDate(marketDateRaw);
-        const marketDate = formatDate(date);
-        const day = weekDayNames[date.getDay()];
-        const parts = elem.details?.time?.split(" - ");
-        days[marketDate] = {
-          "start": parts.length > 0 && parts[0],
-          "end": parts.length > 1 && parts[1],
-        };
-        const weekday = weekdaysList[day];
-        if (weekday) {
-          weekday.push(marketDate);
-        } else {
-          weekdaysList[day] = [marketDate];
-        }
-      }
-      const minStart = minDate(mostFreqDates(
-        Object.keys(days).map((day) => days[day].start).filter((day) => !!day),
-      ));
-      const maxEnd = maxDate(mostFreqDates(
-        Object.keys(days).map((day) => days[day].end).filter((day) => !!day),
-      ));
-      for (weekDayName of weekDayNames) {
-        const data = weekdaysList[weekDayName];
-        const reduced = data && {
-          start: minDate(
-            data.map((date) => days[date].start).filter((day) => !!day),
-          ),
-          end: maxDate(
-            data.map((date) => days[date].end).filter((day) => !!day),
-          ),
-        };
-        market[weekDayName] = (reduced && reduced.start)
-          ? `${reduced.start}-${reduced.end || "23:59"}`
-          : 0;
-      }
-      const fromToStr = (min, max) => `${min}-${max}`;
-      if (minStart) {
-        const globalOpenTime = fromToStr(minStart, maxEnd);
-        market["oeffnungszeiten"] = globalOpenTime;
-        const allDates = allDatesBetween(market.von, market.bis);
-        const closed = [];
-        const hours = [];
-        for (date of allDates) {
-          if (!days[date]) {
-            closed.push(date);
-          } else {
-            const dayData = days[date];
-            const dayOpenStr = fromToStr(dayData.start, dayData.end || "23:59");
-            if (dayOpenStr != globalOpenTime) {
-              hours.push(`${date}=${dayOpenStr}`);
-            }
-          }
-        }
-        market["closed-exc"] = closed.length > 0 ? closed.join(",") : 0;
-        market["hours-exc"] = hours.length > 0 ? hours.join(",") : 0;
-      }
-
-      // "closed-exc": "04.11.24,11.11.24,18.11.24,25.11.24,02.12.24,09.12.24,16.12.24,23.12.24,30.12.24,06.01.25,13.01.25",
-      // "closed-exc-readable": "montags",
-      // "hours-exc": "01.12.24=11:00-18:00"
-      // "hours-exc-readable": "sonntags nur bis 19 Uhr",
-    }
-  }
-  fs.writeFileSync(
-    "./markets_wmf.json",
-    JSON.stringify(existing, null, 2),
-    "utf-8",
-  );
-};
-
-getHtml(
-  "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte/",
-).then((content) => scrape(content));
-getUniqueLocations();
-updateDescription();
-updateFromToDates();
-updateWeekDays();
-findMissingDescriptions();
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});
