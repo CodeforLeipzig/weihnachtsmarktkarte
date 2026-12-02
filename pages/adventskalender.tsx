@@ -15,6 +15,7 @@ export async function getStaticProps() {
     strasse: m.strasse,
     plz_ort: m.plz_ort,
     image: m.image || null,
+    w3: m.w3 || null,
     von: m.von,
     bis: m.bis,
   }));
@@ -47,6 +48,7 @@ interface MarketEntry {
   strasse: string;
   plz_ort: string;
   image: string | null;
+  w3: string | null;
   von: string;
   bis: string;
 }
@@ -179,10 +181,9 @@ const AdventskalenderPage: NextPage<{ markets: MarketEntry[] }> = ({ markets }) 
                 today.getDate() === door.day;
 
               return (
-                <button
+                <div
                   key={door.day}
-                  onClick={() => toggleDoor(door.day)}
-                  disabled={isLocked}
+                  onClick={() => !isLocked && toggleDoor(door.day)}
                   className={[
                     "relative aspect-square rounded-xl border-2 p-3 text-left transition-all duration-200 flex flex-col justify-between",
                     isOpen
@@ -202,9 +203,32 @@ const AdventskalenderPage: NextPage<{ markets: MarketEntry[] }> = ({ markets }) 
                   </span>
 
                   {isOpen && door.market ? (
-                    <span className="text-xs md:text-sm font-bold leading-tight line-clamp-3">
-                      {door.market.shortname || door.market.name}
-                    </span>
+                    <div className="flex flex-col gap-1 min-h-0">
+                      {door.market.image && (
+                        <Link
+                          href={`/?id=${door.market.id}`}
+                          onClick={(e) => e.stopPropagation()}
+                          className="shrink-0"
+                        >
+                          <img
+                            src={`/images/${door.market.image}`}
+                            alt={door.market.name}
+                            className="w-full h-12 object-cover rounded-md border border-darkblue/20"
+                            loading="lazy"
+                          />
+                        </Link>
+                      )}
+                      <Link
+                        href={`/?id=${door.market.id}`}
+                        onClick={(e) => e.stopPropagation()}
+                        className={[
+                          "text-xs md:text-sm font-bold leading-tight line-clamp-2 underline",
+                          isOpen ? "text-darkblue hover:text-darkblue/70" : "text-gold",
+                        ].join(" ")}
+                      >
+                        {door.market.shortname || door.market.name}
+                      </Link>
+                    </div>
                   ) : (
                     <span className="text-2xl self-end">
                       {isLocked ? "🔒" : "🎁"}
@@ -216,7 +240,7 @@ const AdventskalenderPage: NextPage<{ markets: MarketEntry[] }> = ({ markets }) 
                       HEUTE
                     </span>
                   )}
-                </button>
+                </div>
               );
             })}
           </div>
@@ -229,35 +253,62 @@ const AdventskalenderPage: NextPage<{ markets: MarketEntry[] }> = ({ markets }) 
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {[...opened]
-                  .sort((a, b) => b - a)
+                  .sort((a, b) => a - b)
                   .map((day) => {
                     const door = doors.find((d) => d.day === day);
                     if (!door || !door.market) return null;
                     const m = door.market;
                     return (
-                      <Link
+                      <div
                         key={day}
-                        href={`/?id=${m.id}`}
-                        className="block bg-[#0e2133] border border-gold/30 rounded-xl p-4 hover:border-gold hover:bg-[#12293f] transition-colors no-underline"
+                        className="bg-[#0e2133] border border-gold/30 rounded-xl p-4 hover:border-gold hover:bg-[#12293f] transition-colors"
                       >
                         <div className="flex items-start gap-3">
                           <span className="text-3xl font-bold text-gold font-clanbold shrink-0 w-10">
                             {day}
                           </span>
-                          <div>
-                            <h3 className="font-bold text-gold text-lg leading-tight">
+                          <div className="flex-1 min-w-0">
+                            <Link
+                              href={`/?id=${m.id}`}
+                              className="font-bold text-gold text-lg leading-tight hover:text-secondary underline"
+                            >
                               {m.name}
-                            </h3>
+                            </Link>
                             <p className="text-sm text-gray-lightgray mt-1">
                               📍 {m.strasse}, {m.plz_ort}
                               {m.bezirk && <> · {m.bezirk}</>}
                             </p>
-                            <p className="text-xs text-secondary mt-2 underline">
-                              Auf der Karte ansehen →
-                            </p>
+                            <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2">
+                              <Link
+                                href={`/?id=${m.id}`}
+                                className="text-xs text-secondary underline hover:text-gold"
+                              >
+                                Auf der Karte ansehen →
+                              </Link>
+                              {m.w3 && (
+                                <a
+                                  href={m.w3}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="text-xs text-secondary underline hover:text-gold"
+                                >
+                                  Offizielle Seite ↗
+                                </a>
+                              )}
+                            </div>
                           </div>
                         </div>
-                      </Link>
+                        {m.image && (
+                          <Link href={`/?id=${m.id}`} className="block mt-3">
+                            <img
+                              src={`/images/${m.image}`}
+                              alt={m.name}
+                              className="w-full h-40 object-cover rounded-lg border border-gold/20"
+                              loading="lazy"
+                            />
+                          </Link>
+                        )}
+                      </div>
                     );
                   })}
               </div>

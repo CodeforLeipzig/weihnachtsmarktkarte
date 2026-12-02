@@ -95,25 +95,36 @@ const MapSite: NextPage = (mapData: any) => {
 
   const [marketsData, setMarketsData] = useState<any>(mapData.markets);
 
+  // tracks whether the initial query was handled, so the splash is only
+  // shown once on first load without a valid id – not on later re-runs
+  // (e.g. after closing the sidebar rewrites the query)
+  const introHandled = useRef(false);
+
   // when the query string is read check if we have an id
   useEffect(() => {
     if (!isReady) return;
     const queryId = Number(query.id);
-    const allowedId = mapData.allowedIds.includes(Number(query.id));
+    const allowedId = mapData.allowedIds.includes(queryId);
     if (Boolean(query.id) && allowedId && queryId !== marketId) {
-      const queriedMarket = marketsData.filter((d: any) => d.id == queryId)[0];
+      // look up in the full (unfiltered) market list, the filtered
+      // marketsData state may not contain the market yet
+      const queriedMarket = mapData.markets.filter(
+        (d: any) => Number(d.id) === queryId
+      )[0];
       // make 2X sure we have the data
       if (queriedMarket) {
+        introHandled.current = true;
         setMarketId(queryId);
         setMarketData(queriedMarket);
         setModalOpen(false);
         setZoomToCenter([queriedMarket.lng, queriedMarket.lat]);
         setMapZoom(11);
       }
-    } else {
+    } else if (!introHandled.current) {
+      introHandled.current = true;
       setModalOpen(true);
     }
-  }, [isReady]);
+  }, [isReady, query.id]);
 
   // when the id changes -> open the sidebar and set the query
   useEffect(() => {
@@ -205,10 +216,14 @@ const MapSite: NextPage = (mapData: any) => {
   ]);
 
   // when the sidebar is closed -> set markerId to null
+  // (only on a real close open->closed, not on the initial mount where a
+  // deep-linked ?id= may be setting marketId in the same batch)
+  const prevSidebarInfoOpen = useRef(sidebarInfoOpen);
   useEffect(() => {
-    if (!sidebarInfoOpen) {
+    if (prevSidebarInfoOpen.current && !sidebarInfoOpen) {
       setMarketId(null);
     }
+    prevSidebarInfoOpen.current = sidebarInfoOpen;
   }, [sidebarInfoOpen]);
 
   // when the nav view changes
