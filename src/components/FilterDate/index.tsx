@@ -100,7 +100,7 @@ const FilterDate: FC<FilterDateType> = ({
           }}
           defaultMonth={defaultMonth}
           today={today}
-          month={fromMonth}
+          startMonth={fromMonth}
           endMonth={toMonth}
           locale={de}
           weekStartsOn={1}
