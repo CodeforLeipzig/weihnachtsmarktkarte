@@ -107,6 +107,122 @@
       }
     },
     {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "04.12.26",
+      "to": "04.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "04.12.26",
+        "dateTo": "04.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-1-20261205-1",
       "summary": "Weihnachtsmarkt auf der Feinkost",
       "from": "05.12.26",
@@ -193,7 +309,7 @@
       }
     },
     {
-      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-2-20261205",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-20261205",
       "summary": "HGB Wintermarkt",
       "from": "05.12.26",
       "to": "05.12.26",
@@ -213,12 +329,128 @@
           "city": "Leipzig"
         },
         "description": "",
-        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-2-20261205?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-20261205?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": [
           {
             "date": "06.12.26",
             "dateTo": null,
-            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-2-20261206-1"
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-20261206-1"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "05.12.26",
+      "to": "05.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "05.12.26",
+        "dateTo": "05.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
           }
         ]
       }
@@ -245,6 +477,31 @@
         },
         "description": "Weihnachten steht vor der Tür und der Förderverein lässt wieder den Botanischen Garten im Advent glänzen. Mit alkoholfreien Punsch und hausgemachten Waffeln stimmen wir winterlich-botanisch auf die Adventszeit ein und machen ausnahmsweise die Gewächshaustüren auf.Mit Geschenken aus dem Botanischen Garten machen Sie gleich mehreren eine Freude. Alle Einnahmen kommen dem Ausbau, dem Erhalt und Pflege des Gartens zugute. Sie sorgen für den Erhalt der Artenvielfalt und geben unseren Gärtner/-innen die finanzielle Freiheit, wirklich alles aus den Sammlungen rauszuholen. Wir freuen uns auf einen schönen Advents-Samstag.Kostenfrei, ohne AnmeldungFörderkreis des Botanischen Gartens der Universität Leipzig e. V.",
         "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/oeffnung-im-advent?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": []
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/a-victorian-christmas-historischer-weihnachtsmarkt",
+      "summary": "A Victorian Christmas - Historischer Weihnachtsmarkt",
+      "from": "05.12.26",
+      "to": "05.12.26",
+      "timeFrom": "13:00",
+      "timeTo": null,
+      "location": "Biedermeierstrand Hayna",
+      "details": {
+        "name": "A Victorian Christmas - Historischer Weihnachtsmarkt",
+        "date": "05.12.26",
+        "dateTo": "05.12.26",
+        "timeFrom": "13:00",
+        "timeTo": null,
+        "location": {
+          "name": "Biedermeierstrand Hayna",
+          "street": "Zum Biedermeierstrand",
+          "zipcode": "04435",
+          "city": "Schkeuditz"
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/a-victorian-christmas-historischer-weihnachtsmarkt?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": []
       }
     },
@@ -349,33 +606,33 @@
           "zipcode": "04129",
           "city": "Leipzig"
         },
-        "description": "",
+        "description": "Besuchen Sie den Stand unseres Hospiz-Förderkreises auf dem Eutritzscher Weihnachtsmarkt!",
         "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/eutritzscher-weihnachtsmarkt?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": []
       }
     },
     {
-      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarktstand-des-foerderkreises-auf-dem-eutritzscher-markt",
-      "summary": "Weihnachtsmarktstand des Förderkreises auf dem Eutritzscher Markt",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-17",
+      "summary": "Weihnachtsmarkt",
       "from": "05.12.26",
       "to": "05.12.26",
-      "timeFrom": "14:00",
+      "timeFrom": "14:30",
       "timeTo": null,
-      "location": "Eutritzscher Markt",
+      "location": "Park",
       "details": {
-        "name": "Weihnachtsmarktstand des Förderkreises auf dem Eutritzscher Markt",
+        "name": "Weihnachtsmarkt",
         "date": "05.12.26",
         "dateTo": "05.12.26",
-        "timeFrom": "14:00",
+        "timeFrom": "14:30",
         "timeTo": null,
         "location": {
-          "name": "Eutritzscher Markt",
+          "name": "Park",
           "street": "",
-          "zipcode": "04129",
-          "city": "Leipzig"
+          "zipcode": "04425",
+          "city": "Taucha"
         },
-        "description": "Besuchen Sie den Stand unseres Hospiz-Förderkreises auf dem Eutritzscher Weihnachtsmarkt!",
-        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarktstand-des-foerderkreises-auf-dem-eutritzscher-markt?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-17?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": []
       }
     },
@@ -430,7 +687,7 @@
       }
     },
     {
-      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-2-20261206-1",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-20261206-1",
       "summary": "HGB Wintermarkt",
       "from": "06.12.26",
       "to": "06.12.26",
@@ -450,18 +707,134 @@
           "city": "Leipzig"
         },
         "description": "",
-        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-2-20261206-1?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-20261206-1?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": [
           {
             "date": "05.12.26",
             "dateTo": null,
-            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-2-20261205"
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/hgb-wintermarkt-20261205"
           }
         ]
       }
     },
     {
-      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/veganer-weihnachtsmarkt-leipzig-2",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "06.12.26",
+      "to": "06.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "06.12.26",
+        "dateTo": "06.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/veganer-weihnachtsmarkt-leipzig-1",
       "summary": "Veganer Weihnachtsmarkt Leipzig",
       "from": "06.12.26",
       "to": "06.12.26",
@@ -481,7 +854,7 @@
           "city": "Leipzig"
         },
         "description": "Seid dabei beim 11. Veganen Weihnachtsmarkt Seit vielen Jahren gehört der Vegane Weihnachtsmarkt Leipzig zu den besonderen Adventsveranstaltungen der Stadt. Hier treffen nachhaltiger Konsum, gutes Essen und weihnachtliche Stimmung aufeinander. Ob Sie auf der Suche nach besonderen Geschenkideen sind, sich durch die vielfältige vegane Küche probieren möchten oder einfach einen gemütlichen Wintertag verbringen wollen – auf dem Markt gibt es für viel zu entdecken. Freuen Sie sich unter anderem auf: - vegane Streetfood-Spezialitäten - süße und herzhafte Leckereien - nachhaltige Geschenkideen - Kunsthandwerk - Live-Musik und kulturelles Programm - Informationsstände rund um Nachhaltigkeit, Tier- und Umweltschutz - eine besondere Adventsatmosphäre direkt am Karl-Heine-Kanal Viele Speisen werden in Bio-Qualität angeboten. Außerdem legen wir Wert auf Mehrweg- oder plastikfreie Verpackungen.",
-        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/veganer-weihnachtsmarkt-leipzig-2?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/veganer-weihnachtsmarkt-leipzig-1?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": []
       }
     },
@@ -592,6 +965,31 @@
       }
     },
     {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachten-in-reudnitz",
+      "summary": "Weihnachten in Reudnitz",
+      "from": "06.12.26",
+      "to": "06.12.26",
+      "timeFrom": "14:00",
+      "timeTo": null,
+      "location": "Lene-Voigt-Park",
+      "details": {
+        "name": "Weihnachten in Reudnitz",
+        "date": "06.12.26",
+        "dateTo": "06.12.26",
+        "timeFrom": "14:00",
+        "timeTo": null,
+        "location": {
+          "name": "Lene-Voigt-Park",
+          "street": "Reichpietschstr.",
+          "zipcode": "04317",
+          "city": "Leipzig"
+        },
+        "description": "kleiner feiner Mit-Mach-Adventsmarkt im Lene-Voigt-Park statt",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachten-in-reudnitz?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": []
+      }
+    },
+    {
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/sellerhaeuser-adventslicht-1",
       "summary": "Sellerhäuser Adventslicht",
       "from": "06.12.26",
@@ -617,6 +1015,470 @@
       }
     },
     {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "07.12.26",
+      "to": "07.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "07.12.26",
+        "dateTo": "07.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "08.12.26",
+      "to": "08.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "08.12.26",
+        "dateTo": "08.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "09.12.26",
+      "to": "09.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "09.12.26",
+        "dateTo": "09.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "10.12.26",
+      "to": "10.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "10.12.26",
+        "dateTo": "10.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-rund-ums-eis-1",
       "summary": "Weihnachtsmarkt „Rund ums Eis“",
       "from": "11.12.26",
@@ -639,6 +1501,122 @@
         "description": "Weihnachtsmarkt auf dem Rathausplatz Markkleeberg mit verschiedenen Programmpunkten von Kinderdisco bis Paartanz und der Weihnachtsmann kommt natürlich vorbei.",
         "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-rund-ums-eis-1?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": []
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "11.12.26",
+      "to": "11.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "11.12.26",
+        "dateTo": "11.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
       }
     },
     {
@@ -728,18 +1706,18 @@
           "zipcode": "04229",
           "city": "Leipzig"
         },
-        "description": "FREITAG: Großes Eröffnungsprogramm: Der Weihnachtsmann kommt an – natürlich im Boot! Aber ist er es wirklich? ab 18:00 Uhr Livemusik mit Jon Triol · Zauberhafte Weihnachtsklänge auf dem Saxophon ab 19:00 Uhr SAMSTAG: Mit dem Drachenboot zum Weihnachtsmann: Wir paddeln durch Leipzigs Kanäle, um den Weihnachtsmann zu treffen! Am Ziel gibt es ein kleines Geschenk für jedes Kind. Start: 12:00 / 13:00 / 14:00 / 15:00 Bastelpavillon für kleine und große Kinder von 12:00 - 17:00 Glühweinfahrten im erleuchteten Motorboot: Im festlich geschmückten Boot gleiten wir durch Leipzigs abendliche Wasserlandschaft. Die Lampen des Bootes wetteifern mit den Lichtern an Land… Start: 16:00 / 16:30 / 17:00 Livemusik mit Blastik · das Blechbläser-Quintett mit temperamentvollen Weihnachtsklängen 16:00 und 17:00 auf der Bühne Geschichten von Liebe, Glück und Frieden · erzählt von Andi Rietschel · für Kinder und Erwachsene 16:30 und 17:30 an der Feuerschale SONNTAG: Weihnachts-Quiztour für Kids: Mit dem Motorboot fahren wir durch die winterliche Wasserlandschaft, begleitet von weihnachtlichen Geschichten und einem lustigen Quiz. Start: 11:00 / 12:00 / 13:00 / 14:00 / 15:00 Klanghölzer aus dem Weihnachtswald: Workshop für Kinder von 5-10 Jahren. Wir sägen, schnitzen, schleifen und lackieren… und fertig ist ein Musikinstrument, das wir ausprobieren! Start: 11:00 / 13:00 Trommel-Workshop mit Ndungu Kina: „Weihnachten in Afrika“ für Kinder und Erwachsene – und natürlich könnt ihr auch eure Klanghölzer aus dem Kurs davor mitbringen Start: 14:30 ALLE DREI TAGE: Essen und Trinken vom Feinsten: Deftiges Grillangebot, exotische Köstlichkeiten, heiße Waffeln und Suppen ?????? sowie coole und heiße Getränke aller Art ??????",
+        "description": "Der erste Leipziger Weihnachtsmarkt an und auf dem Wasser… mit fetzigen und feierlichen Angeboten für Kinder und Familien. FREITAG: Großes Eröffnungsprogramm: Der Weihnachtsmann kommt an – natürlich im Boot! Aber ist er es wirklich? ab 18:00 Uhr Livemusik mit Jon Triol · Zauberhafte Weihnachtsklänge auf dem Saxophon ab 19:00 Uhr SAMSTAG: Mit dem Drachenboot zum Weihnachtsmann: Wir paddeln durch Leipzigs Kanäle, um den Weihnachtsmann zu treffen! Am Ziel gibt es ein kleines Geschenk für jedes Kind. Start: 12:00 / 13:00 / 14:00 / 15:00 Bastelpavillon für kleine und große Kinder von 12:00 bis 17:00 Glühwein-Lichterfahrt im Motorboot: Im festlich geschmückten Boot gleiten wir durch Leipzigs abendliche Wasserlandschaft. Die Lampen des Bootes wetteifern mit den Lichtern an Land… Start: 16:00 / 16:30 / 17:00 Livemusik mit Blastik · das Blechbläser-Quintett mit temperamentvollen Weihnachtsklängen 16:00 und 17:00 auf der Bühne Geschichten von Liebe, Glück und Frieden · erzählt von Andi Rietschel · für Kinder und Erwachsene 16:30 und 17:30 an der Feuerschale SONNTAG: Weihnachts-Quiztour für Kids: Mit dem Motorboot fahren wir durch die winterliche Wasserlandschaft, begleitet von weihnachtlichen Geschichten und einem lustigen Quiz. Start: 11:00 / 12:00 / 13:00 / 14:00 Klanghölzer aus dem Weihnachtswald: Workshop für Kinder von 5-10 Jahren. Wir sägen, schnitzen, schleifen und lackieren… und fertig ist ein Musikinstrument, das wir ausprobieren! Start: 11:00 / 13:00 Afrikanischer Trommel-Workshop mit Ndungu Kina: Weihnachten im Kongo – feurige Rhythmen und Geschichten für Kinder und Erwachsene Start: 14:30 ALLE 3 TAGE: Essen und Trinken vom Feinsten: Deftiges Grillangebot, exotische Köstlichkeiten, heiße Waffeln und Suppen + coole und heiße Getränke aller Art Die Veranstaltung trägt nicht-kommerziellen Charakter mit vielen Mitmach-Angeboten für Kinder und Familien - kostenfrei oder zum Selbstkostenpreis. Veranstalter ist ein gemeinnütziger Verein, der SC DHfK Abteilung Kanu.",
         "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261211?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": [
           {
             "date": "12.12.26",
             "dateTo": null,
-            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261212-2"
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261212-1"
           },
           {
             "date": "13.12.26",
             "dateTo": null,
-            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261213-1"
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261213-2"
           }
         ]
       }
@@ -781,7 +1759,123 @@
       }
     },
     {
-      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261212-2",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "12.12.26",
+      "to": "12.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "12.12.26",
+        "dateTo": "12.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261212-1",
       "summary": "Leipziger Wasser-Weihnachtsmarkt",
       "from": "12.12.26",
       "to": "12.12.26",
@@ -800,8 +1894,8 @@
           "zipcode": "04229",
           "city": "Leipzig"
         },
-        "description": "FREITAG: Großes Eröffnungsprogramm: Der Weihnachtsmann kommt an – natürlich im Boot! Aber ist er es wirklich? ab 18:00 Uhr Livemusik mit Jon Triol · Zauberhafte Weihnachtsklänge auf dem Saxophon ab 19:00 Uhr SAMSTAG: Mit dem Drachenboot zum Weihnachtsmann: Wir paddeln durch Leipzigs Kanäle, um den Weihnachtsmann zu treffen! Am Ziel gibt es ein kleines Geschenk für jedes Kind. Start: 12:00 / 13:00 / 14:00 / 15:00 Bastelpavillon für kleine und große Kinder von 12:00 - 17:00 Glühweinfahrten im erleuchteten Motorboot: Im festlich geschmückten Boot gleiten wir durch Leipzigs abendliche Wasserlandschaft. Die Lampen des Bootes wetteifern mit den Lichtern an Land… Start: 16:00 / 16:30 / 17:00 Livemusik mit Blastik · das Blechbläser-Quintett mit temperamentvollen Weihnachtsklängen 16:00 und 17:00 auf der Bühne Geschichten von Liebe, Glück und Frieden · erzählt von Andi Rietschel · für Kinder und Erwachsene 16:30 und 17:30 an der Feuerschale SONNTAG: Weihnachts-Quiztour für Kids: Mit dem Motorboot fahren wir durch die winterliche Wasserlandschaft, begleitet von weihnachtlichen Geschichten und einem lustigen Quiz. Start: 11:00 / 12:00 / 13:00 / 14:00 / 15:00 Klanghölzer aus dem Weihnachtswald: Workshop für Kinder von 5-10 Jahren. Wir sägen, schnitzen, schleifen und lackieren… und fertig ist ein Musikinstrument, das wir ausprobieren! Start: 11:00 / 13:00 Trommel-Workshop mit Ndungu Kina: „Weihnachten in Afrika“ für Kinder und Erwachsene – und natürlich könnt ihr auch eure Klanghölzer aus dem Kurs davor mitbringen Start: 14:30 ALLE DREI TAGE: Essen und Trinken vom Feinsten: Deftiges Grillangebot, exotische Köstlichkeiten, heiße Waffeln und Suppen ?????? sowie coole und heiße Getränke aller Art ??????",
-        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261212-2?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "description": "Der erste Leipziger Weihnachtsmarkt an und auf dem Wasser… mit fetzigen und feierlichen Angeboten für Kinder und Familien. FREITAG: Großes Eröffnungsprogramm: Der Weihnachtsmann kommt an – natürlich im Boot! Aber ist er es wirklich? ab 18:00 Uhr Livemusik mit Jon Triol · Zauberhafte Weihnachtsklänge auf dem Saxophon ab 19:00 Uhr SAMSTAG: Mit dem Drachenboot zum Weihnachtsmann: Wir paddeln durch Leipzigs Kanäle, um den Weihnachtsmann zu treffen! Am Ziel gibt es ein kleines Geschenk für jedes Kind. Start: 12:00 / 13:00 / 14:00 / 15:00 Bastelpavillon für kleine und große Kinder von 12:00 bis 17:00 Glühwein-Lichterfahrt im Motorboot: Im festlich geschmückten Boot gleiten wir durch Leipzigs abendliche Wasserlandschaft. Die Lampen des Bootes wetteifern mit den Lichtern an Land… Start: 16:00 / 16:30 / 17:00 Livemusik mit Blastik · das Blechbläser-Quintett mit temperamentvollen Weihnachtsklängen 16:00 und 17:00 auf der Bühne Geschichten von Liebe, Glück und Frieden · erzählt von Andi Rietschel · für Kinder und Erwachsene 16:30 und 17:30 an der Feuerschale SONNTAG: Weihnachts-Quiztour für Kids: Mit dem Motorboot fahren wir durch die winterliche Wasserlandschaft, begleitet von weihnachtlichen Geschichten und einem lustigen Quiz. Start: 11:00 / 12:00 / 13:00 / 14:00 Klanghölzer aus dem Weihnachtswald: Workshop für Kinder von 5-10 Jahren. Wir sägen, schnitzen, schleifen und lackieren… und fertig ist ein Musikinstrument, das wir ausprobieren! Start: 11:00 / 13:00 Afrikanischer Trommel-Workshop mit Ndungu Kina: Weihnachten im Kongo – feurige Rhythmen und Geschichten für Kinder und Erwachsene Start: 14:30 ALLE 3 TAGE: Essen und Trinken vom Feinsten: Deftiges Grillangebot, exotische Köstlichkeiten, heiße Waffeln und Suppen + coole und heiße Getränke aller Art Die Veranstaltung trägt nicht-kommerziellen Charakter mit vielen Mitmach-Angeboten für Kinder und Familien - kostenfrei oder zum Selbstkostenpreis. Veranstalter ist ein gemeinnütziger Verein, der SC DHfK Abteilung Kanu.",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261212-1?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": [
           {
             "date": "11.12.26",
@@ -811,7 +1905,7 @@
           {
             "date": "13.12.26",
             "dateTo": null,
-            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261213-1"
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261213-2"
           }
         ]
       }
@@ -959,7 +2053,7 @@
       }
     },
     {
-      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261213-1",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261213-2",
       "summary": "Leipziger Wasser-Weihnachtsmarkt",
       "from": "13.12.26",
       "to": "13.12.26",
@@ -978,8 +2072,8 @@
           "zipcode": "04229",
           "city": "Leipzig"
         },
-        "description": "FREITAG: Großes Eröffnungsprogramm: Der Weihnachtsmann kommt an – natürlich im Boot! Aber ist er es wirklich? ab 18:00 Uhr Livemusik mit Jon Triol · Zauberhafte Weihnachtsklänge auf dem Saxophon ab 19:00 Uhr SAMSTAG: Mit dem Drachenboot zum Weihnachtsmann: Wir paddeln durch Leipzigs Kanäle, um den Weihnachtsmann zu treffen! Am Ziel gibt es ein kleines Geschenk für jedes Kind. Start: 12:00 / 13:00 / 14:00 / 15:00 Bastelpavillon für kleine und große Kinder von 12:00 - 17:00 Glühweinfahrten im erleuchteten Motorboot: Im festlich geschmückten Boot gleiten wir durch Leipzigs abendliche Wasserlandschaft. Die Lampen des Bootes wetteifern mit den Lichtern an Land… Start: 16:00 / 16:30 / 17:00 Livemusik mit Blastik · das Blechbläser-Quintett mit temperamentvollen Weihnachtsklängen 16:00 und 17:00 auf der Bühne Geschichten von Liebe, Glück und Frieden · erzählt von Andi Rietschel · für Kinder und Erwachsene 16:30 und 17:30 an der Feuerschale SONNTAG: Weihnachts-Quiztour für Kids: Mit dem Motorboot fahren wir durch die winterliche Wasserlandschaft, begleitet von weihnachtlichen Geschichten und einem lustigen Quiz. Start: 11:00 / 12:00 / 13:00 / 14:00 / 15:00 Klanghölzer aus dem Weihnachtswald: Workshop für Kinder von 5-10 Jahren. Wir sägen, schnitzen, schleifen und lackieren… und fertig ist ein Musikinstrument, das wir ausprobieren! Start: 11:00 / 13:00 Trommel-Workshop mit Ndungu Kina: „Weihnachten in Afrika“ für Kinder und Erwachsene – und natürlich könnt ihr auch eure Klanghölzer aus dem Kurs davor mitbringen Start: 14:30 ALLE DREI TAGE: Essen und Trinken vom Feinsten: Deftiges Grillangebot, exotische Köstlichkeiten, heiße Waffeln und Suppen ?????? sowie coole und heiße Getränke aller Art ??????",
-        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261213-1?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "description": "Der erste Leipziger Weihnachtsmarkt an und auf dem Wasser… mit fetzigen und feierlichen Angeboten für Kinder und Familien. FREITAG: Großes Eröffnungsprogramm: Der Weihnachtsmann kommt an – natürlich im Boot! Aber ist er es wirklich? ab 18:00 Uhr Livemusik mit Jon Triol · Zauberhafte Weihnachtsklänge auf dem Saxophon ab 19:00 Uhr SAMSTAG: Mit dem Drachenboot zum Weihnachtsmann: Wir paddeln durch Leipzigs Kanäle, um den Weihnachtsmann zu treffen! Am Ziel gibt es ein kleines Geschenk für jedes Kind. Start: 12:00 / 13:00 / 14:00 / 15:00 Bastelpavillon für kleine und große Kinder von 12:00 bis 17:00 Glühwein-Lichterfahrt im Motorboot: Im festlich geschmückten Boot gleiten wir durch Leipzigs abendliche Wasserlandschaft. Die Lampen des Bootes wetteifern mit den Lichtern an Land… Start: 16:00 / 16:30 / 17:00 Livemusik mit Blastik · das Blechbläser-Quintett mit temperamentvollen Weihnachtsklängen 16:00 und 17:00 auf der Bühne Geschichten von Liebe, Glück und Frieden · erzählt von Andi Rietschel · für Kinder und Erwachsene 16:30 und 17:30 an der Feuerschale SONNTAG: Weihnachts-Quiztour für Kids: Mit dem Motorboot fahren wir durch die winterliche Wasserlandschaft, begleitet von weihnachtlichen Geschichten und einem lustigen Quiz. Start: 11:00 / 12:00 / 13:00 / 14:00 Klanghölzer aus dem Weihnachtswald: Workshop für Kinder von 5-10 Jahren. Wir sägen, schnitzen, schleifen und lackieren… und fertig ist ein Musikinstrument, das wir ausprobieren! Start: 11:00 / 13:00 Afrikanischer Trommel-Workshop mit Ndungu Kina: Weihnachten im Kongo – feurige Rhythmen und Geschichten für Kinder und Erwachsene Start: 14:30 ALLE 3 TAGE: Essen und Trinken vom Feinsten: Deftiges Grillangebot, exotische Köstlichkeiten, heiße Waffeln und Suppen + coole und heiße Getränke aller Art Die Veranstaltung trägt nicht-kommerziellen Charakter mit vielen Mitmach-Angeboten für Kinder und Familien - kostenfrei oder zum Selbstkostenpreis. Veranstalter ist ein gemeinnütziger Verein, der SC DHfK Abteilung Kanu.",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261213-2?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
         "otherDates": [
           {
             "date": "11.12.26",
@@ -989,7 +2083,123 @@
           {
             "date": "12.12.26",
             "dateTo": null,
-            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261212-2"
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-wasser-weihnachtsmarkt-20261212-1"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "13.12.26",
+      "to": "13.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "13.12.26",
+        "dateTo": "13.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
           }
         ]
       }
@@ -1056,6 +2266,586 @@
       }
     },
     {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "14.12.26",
+      "to": "14.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "14.12.26",
+        "dateTo": "14.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "15.12.26",
+      "to": "15.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "15.12.26",
+        "dateTo": "15.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "16.12.26",
+      "to": "16.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "16.12.26",
+        "dateTo": "16.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "17.12.26",
+      "to": "17.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "17.12.26",
+        "dateTo": "17.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "18.12.26",
+      "to": "18.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "18.12.26",
+        "dateTo": "18.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/paunsdorfer-weihnachtsmarkt",
       "summary": "Paunsdorfer Weihnachtsmarkt",
       "from": "18.12.26",
@@ -1112,6 +2902,122 @@
             "date": "12.12.26",
             "dateTo": "13.12.26",
             "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-1-20261212-2"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "19.12.26",
+      "to": "19.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "19.12.26",
+        "dateTo": "19.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
           }
         ]
       }
@@ -1192,6 +3098,122 @@
       }
     },
     {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "20.12.26",
+      "to": "20.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "20.12.26",
+        "dateTo": "20.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-15",
       "summary": "Weihnachtsmarkt",
       "from": "20.12.26",
@@ -1217,28 +3239,235 @@
       }
     },
     {
-      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18",
       "summary": "Leipziger Weihnachtsmarkt",
-      "from": "23.12.26",
-      "to": "23.12.26",
+      "from": "21.12.26",
+      "to": "21.12.26",
       "timeFrom": "11:00",
       "timeTo": null,
-      "location": "Marktplatz Innenstadt",
+      "location": "Leipziger Innenstadt",
       "details": {
         "name": "Leipziger Weihnachtsmarkt",
-        "date": "23.12.26",
-        "dateTo": "23.12.26",
+        "date": "21.12.26",
+        "dateTo": "21.12.26",
         "timeFrom": "11:00",
         "timeTo": null,
         "location": {
-          "name": "Marktplatz Innenstadt",
-          "street": "Markt",
-          "zipcode": "04109",
-          "city": "Leipzig"
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
         },
         "description": "",
-        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
-        "otherDates": []
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "22.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19",
+      "summary": "Leipziger Weihnachtsmarkt",
+      "from": "22.12.26",
+      "to": "22.12.26",
+      "timeFrom": "11:00",
+      "timeTo": null,
+      "location": "Leipziger Innenstadt",
+      "details": {
+        "name": "Leipziger Weihnachtsmarkt",
+        "date": "22.12.26",
+        "dateTo": "22.12.26",
+        "timeFrom": "11:00",
+        "timeTo": null,
+        "location": {
+          "name": "Leipziger Innenstadt",
+          "street": "",
+          "zipcode": "",
+          "city": ""
+        },
+        "description": "",
+        "ical": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261222-19?tx_calendarize_calendar%5Bformat%5D=ics&cHash=360ad6373925e272755e4c7edf3f79fe",
+        "otherDates": [
+          {
+            "date": "04.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261204-1"
+          },
+          {
+            "date": "05.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261205-2"
+          },
+          {
+            "date": "06.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261206-3"
+          },
+          {
+            "date": "07.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261207-4"
+          },
+          {
+            "date": "08.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261208-5"
+          },
+          {
+            "date": "09.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261209-6"
+          },
+          {
+            "date": "10.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261210-7"
+          },
+          {
+            "date": "11.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261211-8"
+          },
+          {
+            "date": "12.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261212-9"
+          },
+          {
+            "date": "13.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261213-10"
+          },
+          {
+            "date": "14.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261214-11"
+          },
+          {
+            "date": "15.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261215-12"
+          },
+          {
+            "date": "16.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261216-13"
+          },
+          {
+            "date": "17.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261217-14"
+          },
+          {
+            "date": "18.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261218-15"
+          },
+          {
+            "date": "19.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261219-16"
+          },
+          {
+            "date": "20.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261220-17"
+          },
+          {
+            "date": "21.12.26",
+            "dateTo": null,
+            "link": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/leipziger-weihnachtsmarkt-1-20261221-18"
+          }
+        ]
       }
     },
     {

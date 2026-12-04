@@ -27,7 +27,10 @@
     },
     "geometry": {
       "type": "Point",
-      "coordinates": null
+      "coordinates": [
+        12.4739,
+        51.2448778
+      ]
     }
   },
   {
@@ -256,7 +259,10 @@
     },
     "geometry": {
       "type": "Point",
-      "coordinates": null
+      "coordinates": [
+        12.388239,
+        51.3748748
+      ]
     }
   },
   {
@@ -593,7 +599,10 @@
     },
     "geometry": {
       "type": "Point",
-      "coordinates": null
+      "coordinates": [
+        12.3486418,
+        51.3301046
+      ]
     }
   },
   {
@@ -746,6 +755,23 @@
   {
     "type": "feature",
     "properties": {
+      "name": "Lene-Voigt-Park",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachten-in-reudnitz",
+      "street": "Reichpietschstr.",
+      "zipcode": "04317",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.3981886,
+        51.3350645
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
       "name": "Emmauskirche Sellerhausen",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/sellerhaeuser-adventslicht-1",
       "street": "Wurzner Straße 160",
@@ -771,7 +797,10 @@
     },
     "geometry": {
       "type": "Point",
-      "coordinates": null
+      "coordinates": [
+        12.4550933,
+        51.3512051
+      ]
     }
   },
   {
@@ -785,7 +814,10 @@
     },
     "geometry": {
       "type": "Point",
-      "coordinates": null
+      "coordinates": [
+        12.4198421,
+        51.3662638
+      ]
     }
   },
   {
@@ -901,7 +933,10 @@
     },
     "geometry": {
       "type": "Point",
-      "coordinates": null
+      "coordinates": [
+        12.2620787,
+        51.2867101
+      ]
     }
   },
   {
@@ -915,7 +950,10 @@
     },
     "geometry": {
       "type": "Point",
-      "coordinates": null
+      "coordinates": [
+        12.2130024,
+        51.2623981
+      ]
     }
   },
   {
@@ -929,7 +967,10 @@
     },
     "geometry": {
       "type": "Point",
-      "coordinates": null
+      "coordinates": [
+        12.1683822,
+        51.3056112
+      ]
     }
   },
   {
@@ -953,6 +994,23 @@
     "type": "feature",
     "properties": {
       "name": "Biedermeierstrand Hayna",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/a-victorian-christmas-historischer-weihnachtsmarkt",
+      "street": "Zum Biedermeierstrand",
+      "zipcode": "04435",
+      "city": "Schkeuditz"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.323037893857437,
+        51.43051905
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Biedermeierstrand Hayna",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/viktorianischer-weihnachtsmarkt-1",
       "street": "Zur Schafhöhe ",
       "zipcode": "04435",
@@ -961,6 +1019,23 @@
     "geometry": {
       "type": "Point",
       "coordinates": null
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Park",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-17",
+      "street": "Park",
+      "zipcode": "04425",
+      "city": "Taucha"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.5078249,
+        51.3770588
+      ]
     }
   },
   {
