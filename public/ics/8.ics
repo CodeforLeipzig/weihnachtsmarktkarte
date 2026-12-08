@@ -5,14 +5,13 @@ METHOD:REQUEST
 NAME:Dölitzer Adventsmarkt
 X-WR-CALNAME:Dölitzer Adventsmarkt
 BEGIN:VEVENT
-UID:c9e4e2cf-7d9b-4a14-b60a-7806a99eefcd
+UID:c9ce0ef5-8273-4d39-a3d0-fb29dbdd9227
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T130000Z
-DTEND:20251130T225900Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T120000Z
+DTEND:20261129T170000Z
 SUMMARY:Dölitzer Adventsmarkt
 LOCATION:Vollhardtstraße 16\, 04279 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/adventsmarkt-in-der-doelitzer-wassermuehle
+URL;VALUE=URI:https://doelitzer-wassermuehle.de
 END:VEVENT
 END:VCALENDAR

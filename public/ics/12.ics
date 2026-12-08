@@ -5,14 +5,13 @@ METHOD:REQUEST
 NAME:Kleiner Weihnachtsmarkt im Gohliser Wannenbad
 X-WR-CALNAME:Kleiner Weihnachtsmarkt im Gohliser Wannenbad
 BEGIN:VEVENT
-UID:0a4f25b7-1bd7-446b-83db-f9c81497423b
+UID:0752641e-78b5-43f6-acfb-5ed4997aff09
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T130000Z
-DTEND:20251130T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T130000Z
+DTEND:20261129T170000Z
 SUMMARY:Kleiner Weihnachtsmarkt im Gohliser Wannenbad
 LOCATION:Georg-Schumann-Straße 116\, 04155 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-im-hinterhof
+URL;VALUE=URI:https://leipzig.daznotek.io
 END:VEVENT
 END:VCALENDAR

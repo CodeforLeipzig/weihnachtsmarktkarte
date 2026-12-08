@@ -5,36 +5,36 @@ METHOD:REQUEST
 NAME:Advent unterm Ginkgobaum: Kulturweihnachtsmarkt
 X-WR-CALNAME:Advent unterm Ginkgobaum: Kulturweihnachtsmarkt
 BEGIN:VEVENT
-UID:8a106abe-4390-41b8-a4e3-e636dc7dfe93
+UID:05f43284-b65f-41cd-986d-36ad96e8ef50
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251212T140000Z
-DTEND:20251212T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T140000Z
+DTEND:20261211T190000Z
 SUMMARY:Advent unterm Ginkgobaum: Kulturweihnachtsmarkt
 LOCATION:Lützowstraße 19\, 04157 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/advent-unterm-ginkgobaum-kulturweihnachtsmarkt-2
+ ventsingle/event/kulturweihnachtsmarkt-advent-unterm-ginkgobaum-20261211
 END:VEVENT
 BEGIN:VEVENT
-UID:acdad3c7-9e5c-476f-8801-ddd42056a4b8
+UID:3568243a-6d78-4a1a-b698-139dbe7a0a40
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T140000Z
-DTEND:20251213T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T140000Z
+DTEND:20261212T190000Z
 SUMMARY:Advent unterm Ginkgobaum: Kulturweihnachtsmarkt
 LOCATION:Lützowstraße 19\, 04157 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/advent-unterm-ginkgobaum-kulturweihnachtsmarkt-2
+ ventsingle/event/kulturweihnachtsmarkt-advent-unterm-ginkgobaum-20261211
 END:VEVENT
 BEGIN:VEVENT
-UID:3d976418-06df-4157-a1b7-55087081f65f
+UID:1539edca-96b5-48b2-b130-3ab4fb722b0d
 SEQUENCE:2
-DTSTAMP:20251217T184604Z
-DTSTART:20251214T140000Z
-DTEND:20251214T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T140000Z
+DTEND:20261213T190000Z
 SUMMARY:Advent unterm Ginkgobaum: Kulturweihnachtsmarkt
 LOCATION:Lützowstraße 19\, 04157 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/advent-unterm-ginkgobaum-kulturweihnachtsmarkt-2
+ ventsingle/event/kulturweihnachtsmarkt-advent-unterm-ginkgobaum-20261211
 END:VEVENT
 END:VCALENDAR

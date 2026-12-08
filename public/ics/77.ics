@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:Chemischer Weihnachtsmarkt
 X-WR-CALNAME:Chemischer Weihnachtsmarkt
 BEGIN:VEVENT
-UID:4859d10d-f81e-4adc-845a-a2d332baf04f
+UID:19c2bf06-732a-4ded-b9f4-e83a41d4f603
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T120000Z
-DTEND:20251213T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T110000Z
+DTEND:20261205T190000Z
 SUMMARY:Chemischer Weihnachtsmarkt
 LOCATION:Am Sportpark 2\, 04179 Leipzig
-URL;VALUE=URI:https://www.chemie-leipzig.de/2025/11/01/chemischer-weihnach
- tsmarkt-2025-save-the-date-13-12-und-standanmeldung/
+URL;VALUE=URI:https://www.chemie-leipzig.de/2026/11/13/unser-nikolaus-woch
+ enende-in-leutzsch/
 END:VEVENT
 END:VCALENDAR

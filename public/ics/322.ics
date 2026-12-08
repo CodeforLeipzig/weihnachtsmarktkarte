@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Weihnachtsmarkt im Leipziger Diakonie Hospiz
+X-WR-CALNAME:Weihnachtsmarkt im Leipziger Diakonie Hospiz
+BEGIN:VEVENT
+UID:8bac8a3c-2fad-49c8-b271-1e7bd2522fe2
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T140000Z
+DTEND:20261212T225900Z
+SUMMARY:Weihnachtsmarkt im Leipziger Diakonie Hospiz
+LOCATION:Magnusstraße 13\, 04129 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/weihnachtsmarkt-im-leipziger-diakonie-hospiz
+END:VEVENT
+END:VCALENDAR

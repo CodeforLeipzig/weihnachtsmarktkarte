@@ -5,135 +5,113 @@ METHOD:REQUEST
 NAME:Weihnachten am Kreuz
 X-WR-CALNAME:Weihnachten am Kreuz
 BEGIN:VEVENT
-UID:d7325794-2589-465c-8301-f39b5c36a723
+UID:54eff765-e6cd-4211-bb10-4589924527c8
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251210T150000Z
-DTEND:20251210T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T120000Z
+DTEND:20261211T210000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 BEGIN:VEVENT
-UID:eed86e8e-160a-404d-89b3-fbaafbc4ed07
+UID:3363993f-17c7-410a-94bb-2b9b251d93b1
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251211T130000Z
-DTEND:20251211T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T120000Z
+DTEND:20261212T210000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 BEGIN:VEVENT
-UID:7618a9a0-01ce-4812-b4ac-7f27d571f1c7
+UID:af428d23-cb33-499c-842d-e7e56dc5e322
 SEQUENCE:2
-DTSTAMP:20251217T184604Z
-DTSTART:20251212T130000Z
-DTEND:20251212T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T120000Z
+DTEND:20261213T200000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 BEGIN:VEVENT
-UID:77f0c53e-e7e2-4d2e-a37a-7235b1097dfa
+UID:37a2f55d-2a5c-42e4-bdff-def466ccfe76
 SEQUENCE:3
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T130000Z
-DTEND:20251213T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261214T130000Z
+DTEND:20261214T200000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 BEGIN:VEVENT
-UID:f04809be-140a-47f9-9b42-90067a93e4ab
+UID:58793aab-4d36-4857-9ca0-d3a4c94e5833
 SEQUENCE:4
-DTSTAMP:20251217T184604Z
-DTSTART:20251214T130000Z
-DTEND:20251214T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261215T130000Z
+DTEND:20261215T200000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 BEGIN:VEVENT
-UID:43498af3-62bd-4ec9-a09b-04be4a0ff892
+UID:5df2f3aa-cb82-447c-b324-613204d876f9
 SEQUENCE:5
-DTSTAMP:20251217T184604Z
-DTSTART:20251215T130000Z
-DTEND:20251215T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261216T130000Z
+DTEND:20261216T200000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 BEGIN:VEVENT
-UID:6fb4edb5-07d5-4634-81c3-9c19a72beb29
+UID:4c1dd81d-fda4-4d1f-ab9d-09681967080f
 SEQUENCE:6
-DTSTAMP:20251217T184604Z
-DTSTART:20251216T130000Z
-DTEND:20251216T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261217T130000Z
+DTEND:20261217T200000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 BEGIN:VEVENT
-UID:e9b47eba-1eae-4124-b521-1901073f4075
+UID:612835c6-4fc0-4115-9ba8-c189c5eda2df
 SEQUENCE:7
-DTSTAMP:20251217T184604Z
-DTSTART:20251217T150000Z
-DTEND:20251217T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261218T120000Z
+DTEND:20261218T210000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 BEGIN:VEVENT
-UID:c6162b51-0061-4df0-8a4d-e69d12095b10
+UID:477bf4b6-a83c-4af0-8582-ba96674377f9
 SEQUENCE:8
-DTSTAMP:20251217T184604Z
-DTSTART:20251218T130000Z
-DTEND:20251218T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261219T120000Z
+DTEND:20261219T210000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 BEGIN:VEVENT
-UID:e9913127-7434-4bf4-a94c-3c043b08449a
+UID:2be57fca-8f64-48b6-a97b-3cff5f708254
 SEQUENCE:9
-DTSTAMP:20251217T184604Z
-DTSTART:20251219T130000Z
-DTEND:20251219T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261220T120000Z
+DTEND:20261220T200000Z
 SUMMARY:Weihnachten am Kreuz
 LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
-END:VEVENT
-BEGIN:VEVENT
-UID:ed51b6d1-5841-4a2e-b473-07d42dce615c
-SEQUENCE:10
-DTSTAMP:20251217T184604Z
-DTSTART:20251220T130000Z
-DTEND:20251220T200000Z
-SUMMARY:Weihnachten am Kreuz
-LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
-END:VEVENT
-BEGIN:VEVENT
-UID:fb884202-37bd-4dba-b2a7-a3fabfe8c900
-SEQUENCE:11
-DTSTAMP:20251217T184604Z
-DTSTART:20251221T130000Z
-DTEND:20251221T200000Z
-SUMMARY:Weihnachten am Kreuz
-LOCATION:Kochstraße 132\, 04277 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachten-am-kreuz-3
+URL;VALUE=URI:https://www.werk-2.de/programm/2026-12-11_weihnachten_am_kre
+ uz_2026
 END:VEVENT
 END:VCALENDAR

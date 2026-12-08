@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Leipziger Wasser-Weihnachtsmarkt
+X-WR-CALNAME:Leipziger Wasser-Weihnachtsmarkt
+BEGIN:VEVENT
+UID:5f0a2011-8330-40ca-bd3a-5cbb293eae72
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T170000Z
+DTEND:20261211T225900Z
+SUMMARY:Leipziger Wasser-Weihnachtsmarkt
+LOCATION:Klingerweg 2\, 04229 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-wasser-weihnachtsmarkt-20261211
+END:VEVENT
+BEGIN:VEVENT
+UID:69c5d8de-c20c-40c9-bc29-94c6e902fa5d
+SEQUENCE:1
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T110000Z
+DTEND:20261212T225900Z
+SUMMARY:Leipziger Wasser-Weihnachtsmarkt
+LOCATION:Klingerweg 2\, 04229 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-wasser-weihnachtsmarkt-20261211
+END:VEVENT
+BEGIN:VEVENT
+UID:e81936e5-3cdf-4d10-9afa-b342593785e0
+SEQUENCE:2
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T100000Z
+DTEND:20261213T225900Z
+SUMMARY:Leipziger Wasser-Weihnachtsmarkt
+LOCATION:Klingerweg 2\, 04229 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-wasser-weihnachtsmarkt-20261211
+END:VEVENT
+END:VCALENDAR

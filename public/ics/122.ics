@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Weihnachtsmarkt Schloss Hohenprießnitz
+X-WR-CALNAME:Weihnachtsmarkt Schloss Hohenprießnitz
+BEGIN:VEVENT
+UID:acbdae3c-0fe2-467a-9fa2-5c8e77e192fb
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261204T150000Z
+DTEND:20261204T200000Z
+SUMMARY:Weihnachtsmarkt Schloss Hohenprießnitz
+LOCATION:Eilenburger Landstraße 8\, 04838 Hohenprießnitz
+URL;VALUE=URI:http://www.schloss-hohenpriessnitz.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:c35d11c3-3bb6-4888-9994-d79692058730
+SEQUENCE:1
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T120000Z
+DTEND:20261205T200000Z
+SUMMARY:Weihnachtsmarkt Schloss Hohenprießnitz
+LOCATION:Eilenburger Landstraße 8\, 04838 Hohenprießnitz
+URL;VALUE=URI:http://www.schloss-hohenpriessnitz.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:ef9f688f-a7b7-48b8-bace-eed5884650fc
+SEQUENCE:2
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T120000Z
+DTEND:20261206T180000Z
+SUMMARY:Weihnachtsmarkt Schloss Hohenprießnitz
+LOCATION:Eilenburger Landstraße 8\, 04838 Hohenprießnitz
+URL;VALUE=URI:http://www.schloss-hohenpriessnitz.de/
+END:VEVENT
+END:VCALENDAR

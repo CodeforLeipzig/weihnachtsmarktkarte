@@ -1,0 +1,425 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Leipziger Winterzauber
+X-WR-CALNAME:Leipziger Winterzauber
+BEGIN:VEVENT
+UID:b93414fe-b51a-4f75-ad53-e6f29d2a680d
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261127T130000Z
+DTEND:20261127T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:80f472d3-4b0a-438f-aa10-17f983be1b07
+SEQUENCE:1
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T130000Z
+DTEND:20261128T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:49669bc8-32f0-4eeb-a799-6b55da24a2bf
+SEQUENCE:2
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T130000Z
+DTEND:20261129T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:2cba36dd-c96b-4c56-a5b1-dd7b12ced9ad
+SEQUENCE:3
+DTSTAMP:20261208T225105Z
+DTSTART:20261130T130000Z
+DTEND:20261130T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:410b9868-eb55-4154-84d4-944be7e002b4
+SEQUENCE:4
+DTSTAMP:20261208T225105Z
+DTSTART:20261201T130000Z
+DTEND:20261201T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:ce72b2f0-50dd-4f6d-ba98-872efe3d24e1
+SEQUENCE:5
+DTSTAMP:20261208T225105Z
+DTSTART:20261202T130000Z
+DTEND:20261202T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:353db67c-f684-486f-aec7-705ec6d202d1
+SEQUENCE:6
+DTSTAMP:20261208T225105Z
+DTSTART:20261203T130000Z
+DTEND:20261203T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:daecd1fd-1934-4a32-a94e-5867d05398d1
+SEQUENCE:7
+DTSTAMP:20261208T225105Z
+DTSTART:20261204T130000Z
+DTEND:20261204T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:cb25df4e-e337-4fb3-bbc7-e1fc5c040ce0
+SEQUENCE:8
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T130000Z
+DTEND:20261205T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:7bf1a8cd-9f24-4f3d-b77b-b7c4546bde93
+SEQUENCE:9
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T130000Z
+DTEND:20261206T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:e91a396c-cc08-4dce-b305-47e6b020e48d
+SEQUENCE:10
+DTSTAMP:20261208T225105Z
+DTSTART:20261207T130000Z
+DTEND:20261207T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:9dd3ee42-c1d2-400b-a0a4-c76ef7e52246
+SEQUENCE:11
+DTSTAMP:20261208T225105Z
+DTSTART:20261208T130000Z
+DTEND:20261208T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:1edc9ae7-b3ae-449a-bcf8-8b5fd47d3de6
+SEQUENCE:12
+DTSTAMP:20261208T225105Z
+DTSTART:20261209T130000Z
+DTEND:20261209T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:33757383-e835-4d48-afd3-9c5ba1a19b57
+SEQUENCE:13
+DTSTAMP:20261208T225105Z
+DTSTART:20261210T130000Z
+DTEND:20261210T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:eb385324-43fe-4361-b3be-2408825ee9eb
+SEQUENCE:14
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T130000Z
+DTEND:20261211T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:2f3e6423-959f-4a7e-8cf5-499affdf6632
+SEQUENCE:15
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T130000Z
+DTEND:20261212T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:533d4529-cd85-4fec-bc6b-3fef754f5175
+SEQUENCE:16
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T130000Z
+DTEND:20261213T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:4dff4cc3-9f5c-417a-b418-13611b924cae
+SEQUENCE:17
+DTSTAMP:20261208T225105Z
+DTSTART:20261214T130000Z
+DTEND:20261214T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:25d4992b-8b9e-4847-b564-0cdebec106ae
+SEQUENCE:18
+DTSTAMP:20261208T225105Z
+DTSTART:20261215T130000Z
+DTEND:20261215T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:35e62060-c376-4707-a7a6-12d9564f7c39
+SEQUENCE:19
+DTSTAMP:20261208T225105Z
+DTSTART:20261216T130000Z
+DTEND:20261216T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:1f8edece-c5fd-40ee-b4a1-b9941d5ae492
+SEQUENCE:20
+DTSTAMP:20261208T225105Z
+DTSTART:20261217T130000Z
+DTEND:20261217T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:23c674cf-1c7d-4d4f-9975-46178c1c14ff
+SEQUENCE:21
+DTSTAMP:20261208T225105Z
+DTSTART:20261218T130000Z
+DTEND:20261218T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:abaaa639-763c-41ee-b8c1-55eb677e9602
+SEQUENCE:22
+DTSTAMP:20261208T225105Z
+DTSTART:20261219T130000Z
+DTEND:20261219T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:428ccc32-5999-44bc-a781-428c6ac4ffba
+SEQUENCE:23
+DTSTAMP:20261208T225105Z
+DTSTART:20261220T130000Z
+DTEND:20261220T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:ceefc104-e1bc-44f5-a158-08d40aa4a9d8
+SEQUENCE:24
+DTSTAMP:20261208T225105Z
+DTSTART:20261221T130000Z
+DTEND:20261221T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:cdd37b3d-3cff-4370-9ab3-9b660dbf768d
+SEQUENCE:25
+DTSTAMP:20261208T225105Z
+DTSTART:20261222T130000Z
+DTEND:20261222T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:8f542616-f014-429b-ba54-0adf731613d3
+SEQUENCE:26
+DTSTAMP:20261208T225105Z
+DTSTART:20261223T130000Z
+DTEND:20261223T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:5108993a-3dc3-4427-bcde-e0d598e7ab84
+SEQUENCE:27
+DTSTAMP:20261208T225105Z
+DTSTART:20261224T130000Z
+DTEND:20261224T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:2eebcd21-bffa-4458-8daa-4af23eec7313
+SEQUENCE:28
+DTSTAMP:20261208T225105Z
+DTSTART:20261225T130000Z
+DTEND:20261225T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:3d6d028d-b9b1-47b5-8234-2cede65b7e88
+SEQUENCE:29
+DTSTAMP:20261208T225105Z
+DTSTART:20261226T130000Z
+DTEND:20261226T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:05f4ca28-ea71-4b7b-a56b-741974ce96ab
+SEQUENCE:30
+DTSTAMP:20261208T225105Z
+DTSTART:20261227T130000Z
+DTEND:20261227T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:fd64eba6-e79e-4e8c-977d-fc6d83faec1f
+SEQUENCE:31
+DTSTAMP:20261208T225105Z
+DTSTART:20261228T130000Z
+DTEND:20261228T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:4b9b8166-2c35-455f-bf04-bb2bad41b5f1
+SEQUENCE:32
+DTSTAMP:20261208T225105Z
+DTSTART:20261229T130000Z
+DTEND:20261229T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:177d2749-4d68-47f1-ab90-7e0b52ca1777
+SEQUENCE:33
+DTSTAMP:20261208T225105Z
+DTSTART:20261230T130000Z
+DTEND:20261230T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:6fa73a0c-cdda-437d-a81f-7f46e41fb74c
+SEQUENCE:34
+DTSTAMP:20261208T225105Z
+DTSTART:20261231T130000Z
+DTEND:20261231T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:83eceaa2-661d-458a-8222-c580b5551c94
+SEQUENCE:35
+DTSTAMP:20261208T225105Z
+DTSTART:20270101T130000Z
+DTEND:20270101T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:13557bb7-8539-411a-b481-8c2c7599e7c0
+SEQUENCE:36
+DTSTAMP:20261208T225105Z
+DTSTART:20270102T130000Z
+DTEND:20270102T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+BEGIN:VEVENT
+UID:45f6a55f-e728-47c3-acbd-815a164518bf
+SEQUENCE:37
+DTSTAMP:20261208T225105Z
+DTSTART:20270103T130000Z
+DTEND:20270103T210000Z
+SUMMARY:Leipziger Winterzauber
+LOCATION:Straße des 18. Oktober (Alte Messe)\, 04103 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-winterzauber
+END:VEVENT
+END:VCALENDAR

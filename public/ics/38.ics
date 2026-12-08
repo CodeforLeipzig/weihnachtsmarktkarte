@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:Mit-Mach-Weihnachtsmarkt
 X-WR-CALNAME:Mit-Mach-Weihnachtsmarkt
 BEGIN:VEVENT
-UID:abe1b197-2b2d-41a1-b51a-dac3a11bdce6
+UID:5687ecdd-d9b3-4cc6-9f5d-18ab23797443
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251207T130000Z
-DTEND:20251207T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T130000Z
+DTEND:20261206T180000Z
 SUMMARY:Mit-Mach-Weihnachtsmarkt
 LOCATION:Lene-Voigt-Park (Höhe Heinrichstr.)\, 04317 Leipzig
-URL;VALUE=URI:https://www.muehlstrasse.de/fileadmin/muehlstrasse/user_uplo
- ad/fotos/Projekte/Dezember_Muehle_14_kurz.pdf
+URL;VALUE=URI:https://www.muehlstrasse.de/standorte/feste-und-so/weihnacht
+ smarkt
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Adventsmarkt Pfarrhof Rückmarsdorf
+X-WR-CALNAME:Adventsmarkt Pfarrhof Rückmarsdorf
+BEGIN:VEVENT
+UID:86038f8b-75a5-4e3c-8389-46a018d99e81
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T140000Z
+DTEND:20261128T170000Z
+SUMMARY:Adventsmarkt Pfarrhof Rückmarsdorf
+LOCATION:Brandensteinstraße (Kirche Rückmarsdorf)\, 04178 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/adventsmarkt-pfarrhof-rueckmarsdorf
+END:VEVENT
+END:VCALENDAR

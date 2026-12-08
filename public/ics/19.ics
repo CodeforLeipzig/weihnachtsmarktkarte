@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:Weihnachten im Botanischen Garten
 X-WR-CALNAME:Weihnachten im Botanischen Garten
 BEGIN:VEVENT
-UID:d95968c3-9f42-48b4-aff4-2b5966cb2b43
+UID:e94979d9-e463-4a90-b8e6-371231ba92bb
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T120000Z
-DTEND:20251213T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T120000Z
+DTEND:20261205T170000Z
 SUMMARY:Weihnachten im Botanischen Garten
 LOCATION:Linnéstraße 1\, 04103 Leipzig
-URL;VALUE=URI:https://www.lw.uni-leipzig.de/botanischer-garten/detail-vera
- nstaltungen/termin/oeffnung-im-advent
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/oeffnung-im-advent
 END:VEVENT
 END:VCALENDAR

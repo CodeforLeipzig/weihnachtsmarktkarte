@@ -5,25 +5,25 @@ METHOD:REQUEST
 NAME:Weihnachtsmarkt Torhaus
 X-WR-CALNAME:Weihnachtsmarkt Torhaus
 BEGIN:VEVENT
-UID:d553ed50-9554-466f-ba72-30e713b63f1e
+UID:77ef0cc6-8821-43a8-b650-f5ef9905007e
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251206T130000Z
-DTEND:20251206T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T130000Z
+DTEND:20261205T170000Z
 SUMMARY:Weihnachtsmarkt Torhaus
 LOCATION:Kirchstraße 40\, 04416 Markkleeberg
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-im-schlosshof-am-torhaus-markkleeberg
+URL;VALUE=URI:https://torhaus-markkleeberg.de/veranstaltungen/weihnachtsma
+ rkt-im-schlosshof-am-torhaus-markkleeberg/
 END:VEVENT
 BEGIN:VEVENT
-UID:66e17535-e86d-4396-9b79-023b9cb26159
+UID:052f02b1-f122-4c6a-a560-ad1a41f563b9
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251207T130000Z
-DTEND:20251207T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T130000Z
+DTEND:20261206T170000Z
 SUMMARY:Weihnachtsmarkt Torhaus
 LOCATION:Kirchstraße 40\, 04416 Markkleeberg
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-im-schlosshof-am-torhaus-markkleeberg
+URL;VALUE=URI:https://torhaus-markkleeberg.de/veranstaltungen/weihnachtsma
+ rkt-im-schlosshof-am-torhaus-markkleeberg/
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:Sellerhäuser Adventslicht
 X-WR-CALNAME:Sellerhäuser Adventslicht
 BEGIN:VEVENT
-UID:9c26ebc8-3c6e-4ad6-94db-fd2537b258b0
+UID:3be9ec39-f2df-4b25-9836-7948bf7650da
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251207T130000Z
-DTEND:20251207T160000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
 SUMMARY:Sellerhäuser Adventslicht
 LOCATION:Wurzner Straße 160\, 04318 Leipzig
-URL;VALUE=URI:https://www.kirchspiel-leipzig.de/aktuelles/veranstaltungen-
- 2/
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/sellerhaeuser-adventslicht-1
 END:VEVENT
 END:VCALENDAR

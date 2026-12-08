@@ -5,14 +5,13 @@ METHOD:REQUEST
 NAME:Adventsmarkt Friedenskirche Gohlis
 X-WR-CALNAME:Adventsmarkt Friedenskirche Gohlis
 BEGIN:VEVENT
-UID:af9c1b91-a1af-4d6f-997e-e4c1c234a820
+UID:df591001-1cb6-4c1b-b217-81011999b67b
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251206T130000Z
-DTEND:20251206T163000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T130000Z
+DTEND:20261205T163000Z
 SUMMARY:Adventsmarkt Friedenskirche Gohlis
 LOCATION:Kirchplatz 9\, 04155 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/adventsmarkt-in-der-friedenskirche
+URL;VALUE=URI:https://www.michaelis-friedens.de/kalender/?r34icsym=202612
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,25 @@ METHOD:REQUEST
 NAME:Adventsmarkt in der art Kapella Schkeuditz
 X-WR-CALNAME:Adventsmarkt in der art Kapella Schkeuditz
 BEGIN:VEVENT
-UID:6ddacb4b-ec70-4b5d-9d69-dc8a05ddab3c
+UID:bebf333b-918b-4794-b93b-5d3dacd0ebc1
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T110000Z
-DTEND:20251130T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T110000Z
+DTEND:20261128T170000Z
 SUMMARY:Adventsmarkt in der art Kapella Schkeuditz
 LOCATION:Teichstraße 7\, 04435 Schkeuditz
-URL;VALUE=URI:https://www.schkeuditz.de/regional/veranstaltungen/adventsma
- rkt-in-der-art-kapella-schkeuditz-900002107-27780.html
+URL;VALUE=URI:https://www.schkeuditz.de/regional/veranstaltungen/10-advent
+ smarkt-in-der-art-kapella-schkeuditz-900002685-27780.html
+END:VEVENT
+BEGIN:VEVENT
+UID:65452a22-5e90-4fef-838c-c96a19ae2ae6
+SEQUENCE:1
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T110000Z
+DTEND:20261129T170000Z
+SUMMARY:Adventsmarkt in der art Kapella Schkeuditz
+LOCATION:Teichstraße 7\, 04435 Schkeuditz
+URL;VALUE=URI:https://www.schkeuditz.de/regional/veranstaltungen/10-advent
+ smarkt-in-der-art-kapella-schkeuditz-900002685-27780.html
 END:VEVENT
 END:VCALENDAR

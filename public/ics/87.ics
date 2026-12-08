@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:OH-Supermarkt
 X-WR-CALNAME:OH-Supermarkt
 BEGIN:VEVENT
-UID:bda597f5-01c3-4ad3-bd5b-c4123107a64d
+UID:51443338-2bb5-43d4-bac4-56a5826d5447
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251214T090000Z
-DTEND:20251214T160000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T090000Z
+DTEND:20261213T160000Z
 SUMMARY:OH-Supermarkt
 LOCATION:Markranstädter Straße 8\, 04229 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-plagwitzer-markthalle
+URL;VALUE=URI:https://plagwitzer-markthalle.de/konzerte-und-veranstaltunge
+ n
 END:VEVENT
 END:VCALENDAR

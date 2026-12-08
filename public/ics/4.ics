@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:Advent in den Hinterhöfen Kleinzschochers
 X-WR-CALNAME:Advent in den Hinterhöfen Kleinzschochers
 BEGIN:VEVENT
-UID:379e3f35-dbec-4725-b5bd-60eacecba4f3
+UID:4e100e72-d05b-4082-8f5f-6311e5e07814
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T130000Z
-DTEND:20251213T163000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T130000Z
+DTEND:20261212T170000Z
 SUMMARY:Advent in den Hinterhöfen Kleinzschochers
 LOCATION:Windorfer Straße 49\, 04229 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/advent-in-den-hoefen-kleinzschochers-1
+URL;VALUE=URI:https://bi-kleinzschocher.blogspot.com/2026/11/advent-in-den
+ -hofen-kleinzschochers-am.html?m=1
 END:VEVENT
 END:VCALENDAR

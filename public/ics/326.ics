@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Weihnachtsmarkt Schkeitbarer Straße
+X-WR-CALNAME:Weihnachtsmarkt Schkeitbarer Straße
+BEGIN:VEVENT
+UID:9f1ad925-aac7-4a37-9542-8901d5f29f1b
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261220T130000Z
+DTEND:20261220T225900Z
+SUMMARY:Weihnachtsmarkt Schkeitbarer Straße
+LOCATION:Schkeitbarer Straße\, 04420 Markranstädt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/weihnachtsmarkt-15
+END:VEVENT
+END:VCALENDAR

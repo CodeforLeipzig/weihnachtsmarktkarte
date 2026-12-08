@@ -5,322 +5,333 @@ METHOD:REQUEST
 NAME:Leipziger Weihnachtsmarkt
 X-WR-CALNAME:Leipziger Weihnachtsmarkt
 BEGIN:VEVENT
-UID:a432b97a-f5dd-402b-bd3d-1e972758fc84
+UID:aeea0111-99bd-418e-bb2b-b0e372d86533
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251125T100000Z
-DTEND:20251125T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261124T100000Z
+DTEND:20261124T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:b9c31a4f-aeb6-49ed-b6cc-dc45ef6ca4a7
+UID:5509b779-76d0-4ad9-9a40-c81a434283d8
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251126T100000Z
-DTEND:20251126T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261125T100000Z
+DTEND:20261125T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:fb1ccff6-ad24-4089-b8c6-7997e828f140
+UID:255a9ccf-67b2-4537-b9d6-7609d9971e15
 SEQUENCE:2
-DTSTAMP:20251217T184604Z
-DTSTART:20251127T100000Z
-DTEND:20251127T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261126T100000Z
+DTEND:20261126T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:207bcafa-35dc-47a3-8356-b8a00dbaa925
+UID:b650cd6c-20ba-4529-919b-37a77eff433d
 SEQUENCE:3
-DTSTAMP:20251217T184604Z
-DTSTART:20251128T100000Z
-DTEND:20251128T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261127T100000Z
+DTEND:20261127T210000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:c0dadd18-1ff5-4f39-b22f-b7e641770717
+UID:f0f8742a-f7e5-4d6d-a747-ab881fe8d99e
 SEQUENCE:4
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T100000Z
-DTEND:20251129T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T100000Z
+DTEND:20261128T210000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:069bf72b-4f31-4556-8070-449d9bf3128d
+UID:e5d7d2dc-b57e-4a47-9db2-72ee82b0c410
 SEQUENCE:5
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T100000Z
-DTEND:20251130T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T100000Z
+DTEND:20261129T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:893bb64b-e0f6-41be-8407-32ec900742e2
+UID:01df9620-cd61-45a5-bc0d-d52b7754b37c
 SEQUENCE:6
-DTSTAMP:20251217T184604Z
-DTSTART:20251201T100000Z
-DTEND:20251201T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261130T100000Z
+DTEND:20261130T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:de0effeb-77d9-411c-be67-f7b4514818a7
+UID:8ec072ca-7a99-4218-b44f-b31e7c34b3c5
 SEQUENCE:7
-DTSTAMP:20251217T184604Z
-DTSTART:20251202T100000Z
-DTEND:20251202T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261201T100000Z
+DTEND:20261201T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:7927349a-3e84-4f78-8f30-60362dcd6304
+UID:b3a21622-7814-4abb-ac2e-1295ec2581ca
 SEQUENCE:8
-DTSTAMP:20251217T184604Z
-DTSTART:20251203T100000Z
-DTEND:20251203T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261202T100000Z
+DTEND:20261202T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:9c6e77d4-29fd-4868-a745-bf7a97c04818
+UID:e9a4c12f-2c2e-49ec-995e-f9b2cfd1e0da
 SEQUENCE:9
-DTSTAMP:20251217T184604Z
-DTSTART:20251204T100000Z
-DTEND:20251204T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261203T100000Z
+DTEND:20261203T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:1533d493-fef9-49f8-9b19-22ebe70318b5
+UID:b41141ee-7698-402e-9f49-48d40a291a3c
 SEQUENCE:10
-DTSTAMP:20251217T184604Z
-DTSTART:20251205T100000Z
-DTEND:20251205T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261204T100000Z
+DTEND:20261204T210000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:c1d0ec78-8fdd-4f0e-b983-b15571cc7a90
+UID:e81831ed-e6ec-453e-8edd-ff116b6b272d
 SEQUENCE:11
-DTSTAMP:20251217T184604Z
-DTSTART:20251206T100000Z
-DTEND:20251206T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T100000Z
+DTEND:20261205T210000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:1f042b68-6d52-4e0d-9951-0600bcb5fc26
+UID:d081fb6b-a0d5-4001-8f59-85f4c1cc98e7
 SEQUENCE:12
-DTSTAMP:20251217T184604Z
-DTSTART:20251207T100000Z
-DTEND:20251207T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T100000Z
+DTEND:20261206T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:f2b296bd-ed68-422c-9270-21d01e339c66
+UID:9de75dd0-54c9-47b1-9904-7d3ba7972cb7
 SEQUENCE:13
-DTSTAMP:20251217T184604Z
-DTSTART:20251208T100000Z
-DTEND:20251208T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261207T100000Z
+DTEND:20261207T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:6be12021-2b48-44ae-8919-822363bbb1e0
+UID:4cbfb52f-a994-4142-b8c8-eb28712e4f16
 SEQUENCE:14
-DTSTAMP:20251217T184604Z
-DTSTART:20251209T100000Z
-DTEND:20251209T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261208T100000Z
+DTEND:20261208T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:14f561f1-c1c9-455e-9d8f-1c57ccf7a11f
+UID:4fd6cd68-e289-4f69-8828-16f289d035ce
 SEQUENCE:15
-DTSTAMP:20251217T184604Z
-DTSTART:20251210T100000Z
-DTEND:20251210T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261209T100000Z
+DTEND:20261209T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:654beea6-f534-401d-a496-c5f7400d388d
+UID:84f15993-877e-4487-a457-92287bddfb43
 SEQUENCE:16
-DTSTAMP:20251217T184604Z
-DTSTART:20251211T100000Z
-DTEND:20251211T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261210T100000Z
+DTEND:20261210T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:282158b3-e99b-4364-9d39-567feb4ee757
+UID:ac3f1f3e-bbdc-4b37-8f2c-b21f96e9306c
 SEQUENCE:17
-DTSTAMP:20251217T184604Z
-DTSTART:20251212T100000Z
-DTEND:20251212T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T100000Z
+DTEND:20261211T210000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:c62e375b-6f50-48f7-9511-2add6806a9ae
+UID:ff291b7b-e033-432a-a194-e4acda8ca4b3
 SEQUENCE:18
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T100000Z
-DTEND:20251213T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T100000Z
+DTEND:20261212T210000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:2a9f8d01-caf0-41ee-9326-b2b766ed7b4a
+UID:8ea4b885-720d-4d41-a58f-6543fef3f40a
 SEQUENCE:19
-DTSTAMP:20251217T184604Z
-DTSTART:20251214T100000Z
-DTEND:20251214T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T100000Z
+DTEND:20261213T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:0ac59a95-1933-40a4-86a6-981c4a374523
+UID:3175330b-3d81-4f4b-86a8-914fda72dcfe
 SEQUENCE:20
-DTSTAMP:20251217T184604Z
-DTSTART:20251215T100000Z
-DTEND:20251215T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261214T100000Z
+DTEND:20261214T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:96749468-15ab-4820-b4bd-e880184dbae3
+UID:dba1b4c3-e650-46f0-8c3c-3ca8e0f1cf58
 SEQUENCE:21
-DTSTAMP:20251217T184604Z
-DTSTART:20251216T100000Z
-DTEND:20251216T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261215T100000Z
+DTEND:20261215T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:966ed084-dff3-4bfd-87e4-a98c38b75a70
+UID:8dee73ce-3859-4831-b73b-565c7bb6a7f8
 SEQUENCE:22
-DTSTAMP:20251217T184604Z
-DTSTART:20251217T100000Z
-DTEND:20251217T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261216T100000Z
+DTEND:20261216T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:ed0febdb-57fb-4e19-8e4a-591ba56bfaa4
+UID:464b29cb-1321-4cfb-be10-bfc3e3a2be52
 SEQUENCE:23
-DTSTAMP:20251217T184604Z
-DTSTART:20251218T100000Z
-DTEND:20251218T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261217T100000Z
+DTEND:20261217T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:f4ac7134-366e-4e45-9893-e8f8aed5e6eb
+UID:434546bd-d063-47ba-acd8-e52989e8a9bb
 SEQUENCE:24
-DTSTAMP:20251217T184604Z
-DTSTART:20251219T100000Z
-DTEND:20251219T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261218T100000Z
+DTEND:20261218T210000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:28b16e74-6a8b-4199-a856-19a2eb43d5b7
+UID:328d59b8-c68c-4a6e-8936-32aa96be6272
 SEQUENCE:25
-DTSTAMP:20251217T184604Z
-DTSTART:20251220T100000Z
-DTEND:20251220T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261219T100000Z
+DTEND:20261219T210000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:e9c44859-7238-4c70-b5b9-3bc76958765f
+UID:b3ef580d-bb55-4612-9403-ed601bfb75e7
 SEQUENCE:26
-DTSTAMP:20251217T184604Z
-DTSTART:20251221T100000Z
-DTEND:20251221T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261220T100000Z
+DTEND:20261220T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:86711a46-eb9a-427d-8be7-fdcaca522f22
+UID:bbdeb106-6a26-4d04-b44e-d7d22f17fb46
 SEQUENCE:27
-DTSTAMP:20251217T184604Z
-DTSTART:20251222T100000Z
-DTEND:20251222T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261221T100000Z
+DTEND:20261221T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:806d66db-a418-45f8-a7c2-a074d65d24d4
+UID:046529c6-067d-49cb-ba6d-bedb0757ede9
 SEQUENCE:28
-DTSTAMP:20251217T184604Z
-DTSTART:20251223T100000Z
-DTEND:20251223T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261222T100000Z
+DTEND:20261222T200000Z
 SUMMARY:Leipziger Weihnachtsmarkt
 LOCATION:Markt\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/newsarchiv/news/leipziger-weihnachtsm
- arkt-eroeffnet-mit-blockhaus-und-lesewerkstatt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:73fcf48f-1153-4c2d-9dbe-17529ce35349
+SEQUENCE:29
+DTSTAMP:20261208T225105Z
+DTSTART:20261223T100000Z
+DTEND:20261223T200000Z
+SUMMARY:Leipziger Weihnachtsmarkt
+LOCATION:Markt\, 04109 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/leipziger-weihnachtsmarkt-2026
 END:VEVENT
 END:VCALENDAR

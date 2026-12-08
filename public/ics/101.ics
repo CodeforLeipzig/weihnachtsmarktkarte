@@ -5,14 +5,13 @@ METHOD:REQUEST
 NAME:Kunst- und Gewerbehof HP7
 X-WR-CALNAME:Kunst- und Gewerbehof HP7
 BEGIN:VEVENT
-UID:a4619f8c-dc54-4ab8-ba5b-615faf0ec72c
+UID:693bc1a9-b1ce-4ec7-8276-f8d643a86676
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T130000Z
-DTEND:20251129T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T120000Z
+DTEND:20261205T200000Z
 SUMMARY:Kunst- und Gewerbehof HP7
 LOCATION:Hans-Poeche-Straße 7\, 04103 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/hp7-weihnachts-kunst-designmarkt-kunst-gewerbehof-hp7
+URL;VALUE=URI:https://imginn.com/p/DfCK03GjieL/
 END:VEVENT
 END:VCALENDAR

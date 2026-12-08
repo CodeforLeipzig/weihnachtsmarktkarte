@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Weihnachtsmarkt Park Taucha
+X-WR-CALNAME:Weihnachtsmarkt Park Taucha
+BEGIN:VEVENT
+UID:4d6ae705-0702-49b8-be85-1c48ca5e4c47
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T133000Z
+DTEND:20261205T225900Z
+SUMMARY:Weihnachtsmarkt Park Taucha
+LOCATION:Park\, 04425 Taucha
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/weihnachtsmarkt-17
+END:VEVENT
+END:VCALENDAR

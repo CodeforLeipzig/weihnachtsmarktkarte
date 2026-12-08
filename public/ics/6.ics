@@ -5,25 +5,23 @@ METHOD:REQUEST
 NAME:Adventsmarkt im Kulturhof Gohlis
 X-WR-CALNAME:Adventsmarkt im Kulturhof Gohlis
 BEGIN:VEVENT
-UID:ee6d8c8a-5812-4fbb-92d2-703b96216dd3
+UID:3b22c17f-2688-4e87-bde8-80b8624b7704
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T120000Z
-DTEND:20251129T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T120000Z
+DTEND:20261128T190000Z
 SUMMARY:Adventsmarkt im Kulturhof Gohlis
 LOCATION:Eisenacher Str. 72\, 04155 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/adventsmarkt-im-kulturhof-gohlis
+URL;VALUE=URI:https://kulturhof-gohlis.de/
 END:VEVENT
 BEGIN:VEVENT
-UID:4efe6b6a-7956-430d-9961-1f18dae7368f
+UID:e8aac53c-b8d6-42cf-89b8-ab9145fbe736
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T100000Z
-DTEND:20251130T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T100000Z
+DTEND:20261129T170000Z
 SUMMARY:Adventsmarkt im Kulturhof Gohlis
 LOCATION:Eisenacher Str. 72\, 04155 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/adventsmarkt-im-kulturhof-gohlis
+URL;VALUE=URI:https://kulturhof-gohlis.de/
 END:VEVENT
 END:VCALENDAR

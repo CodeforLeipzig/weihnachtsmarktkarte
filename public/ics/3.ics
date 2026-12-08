@@ -2,15 +2,15 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//sebbo.net//ical-generator//EN
 METHOD:REQUEST
-NAME:Weihnachtsmarkt am Zuckelhausener Teich
-X-WR-CALNAME:Weihnachtsmarkt am Zuckelhausener Teich
+NAME:Weihnachtszauber um den Teich 2026
+X-WR-CALNAME:Weihnachtszauber um den Teich 2026
 BEGIN:VEVENT
-UID:6d7c8e16-a5d9-4b5d-9238-a3119e380c1c
+UID:9c19a54e-70c7-4a84-8d7a-f5165fb25195
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T130000Z
-DTEND:20251213T225900Z
-SUMMARY:Weihnachtsmarkt am Zuckelhausener Teich
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T140000Z
+DTEND:20261212T225900Z
+SUMMARY:Weihnachtszauber um den Teich 2026
 LOCATION:Zuckelhausener Ring 17 \, 04288 Leipzig
 URL;VALUE=URI:https://www.berggut.de/veranstaltungen/aktuelle-veranstaltun
  gen/aktuell-detail/termin/2025/dezember/13//weihnachtsmarkt-holzhausen

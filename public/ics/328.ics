@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Paunsdorfer Weihnachtsmarkt
+X-WR-CALNAME:Paunsdorfer Weihnachtsmarkt
+BEGIN:VEVENT
+UID:7d67a3e0-1858-4dad-9b07-a6adfcce0f68
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261218T120000Z
+DTEND:20261218T170000Z
+SUMMARY:Paunsdorfer Weihnachtsmarkt
+LOCATION:Südblick 5A\, 04329 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/paunsdorfer-weihnachtsmarkt
+END:VEVENT
+END:VCALENDAR

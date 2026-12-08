@@ -5,14 +5,15 @@ METHOD:REQUEST
 NAME:Weihnachten mit Kreuz - der Ilses Erika Weihnachtsmarkt
 X-WR-CALNAME:Weihnachten mit Kreuz - der Ilses Erika Weihnachtsmarkt
 BEGIN:VEVENT
-UID:793c527c-8dc3-4aed-9dd4-9e389d616f32
+UID:c086b6b3-c1cc-498f-857d-c450e7d6de07
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T130000Z
-DTEND:20251213T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T150000Z
+DTEND:20261205T225900Z
 SUMMARY:Weihnachten mit Kreuz - der Ilses Erika Weihnachtsmarkt
 LOCATION:Bernhard-Göring-Str. 152\, 04277 Leipzig
-URL;VALUE=URI:https://www.ilseserika.de/termine-65/weihnachten-mit-kreuz-d
- er-ilses-erika-weihnachtsmarkt.html
+URL;VALUE=URI:https://www.ilseserika.de/termine-65/troedel-ramsch-coole-lu
+ mpen-weihnachtsflohmarkt-im-biergarten-des-ilses-erika-ab-23-00-uhr-party-
+ im-club.html
 END:VEVENT
 END:VCALENDAR

@@ -5,519 +5,1026 @@ METHOD:REQUEST
 NAME:Winterdorf Paunsdorf
 X-WR-CALNAME:Winterdorf Paunsdorf
 BEGIN:VEVENT
-UID:1ff6013a-a7fa-4f01-9587-4f0ada044193
+UID:290b90d3-9806-4681-9473-d4212081035c
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251120T090000Z
-DTEND:20251120T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261120T090000Z
+DTEND:20261120T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:37d71ed7-5a47-4875-b1f7-2c4b0433c105
+UID:c0f9d94f-02ec-43bd-87ac-454bb6bc0016
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251121T090000Z
-DTEND:20251121T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261121T090000Z
+DTEND:20261121T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:37499ca0-d508-4d54-89be-a358acb4f4b5
+UID:a5331ad5-4011-481f-a29d-bf0a60585b60
 SEQUENCE:2
-DTSTAMP:20251217T184604Z
-DTSTART:20251122T090000Z
-DTEND:20251122T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261122T100000Z
+DTEND:20261122T180000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:c3e3ccb7-b93d-4f60-8a95-daa41f1e6ef4
+UID:d9f6adbb-074a-4e09-a2ec-80eb88b5768a
 SEQUENCE:3
-DTSTAMP:20251217T184604Z
-DTSTART:20251123T100000Z
-DTEND:20251123T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261123T090000Z
+DTEND:20261123T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:94c6390c-6662-4b4e-ae7f-2388df440e2a
+UID:88549e8b-c9aa-41e7-aaea-19cc77ea4673
 SEQUENCE:4
-DTSTAMP:20251217T184604Z
-DTSTART:20251124T090000Z
-DTEND:20251124T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261124T090000Z
+DTEND:20261124T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:6c2fd349-9122-4561-9c9b-7ac6c8978720
+UID:79b5a056-db14-4621-84c6-1b28b0ab84f2
 SEQUENCE:5
-DTSTAMP:20251217T184604Z
-DTSTART:20251125T090000Z
-DTEND:20251125T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261125T090000Z
+DTEND:20261125T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:01450248-515b-4592-96e6-e399cd7e278e
+UID:90b45f9f-a3cd-4fc3-b981-3b868a303cd8
 SEQUENCE:6
-DTSTAMP:20251217T184604Z
-DTSTART:20251126T090000Z
-DTEND:20251126T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261126T090000Z
+DTEND:20261126T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:d341ebd4-9965-4493-a9f1-d2bc4011737f
+UID:b393b2f4-bd50-4935-bfe9-b0236a78d8df
 SEQUENCE:7
-DTSTAMP:20251217T184604Z
-DTSTART:20251127T090000Z
-DTEND:20251127T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261127T090000Z
+DTEND:20261127T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:39355f68-6a33-4999-a5a1-1ff2226804aa
+UID:ea38400c-5d72-4062-8b95-7062ec03e285
 SEQUENCE:8
-DTSTAMP:20251217T184604Z
-DTSTART:20251128T090000Z
-DTEND:20251128T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T090000Z
+DTEND:20261128T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:3b343b2f-585e-4758-b8d1-1f180b66fd3e
+UID:abd9656c-d7f4-4e0f-a2f3-1810d6c7c946
 SEQUENCE:9
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T090000Z
-DTEND:20251129T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T100000Z
+DTEND:20261129T180000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:4b120c54-2c7e-4ead-90cc-2b1655c47ed7
+UID:7e1ede76-6872-4c5f-897a-7803242ac088
 SEQUENCE:10
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T100000Z
-DTEND:20251130T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261130T090000Z
+DTEND:20261130T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:9fe741d9-c691-46c4-b3a8-c9cd7eec8fb8
+UID:19863c7f-6357-4d84-9b79-2528fe2a01bc
 SEQUENCE:11
-DTSTAMP:20251217T184604Z
-DTSTART:20251201T090000Z
-DTEND:20251201T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261201T090000Z
+DTEND:20261201T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:e2646b04-2473-4271-bf09-e4a0664608df
+UID:29513d52-cc9f-49a1-b6dc-e48cc44b0a8d
 SEQUENCE:12
-DTSTAMP:20251217T184604Z
-DTSTART:20251202T090000Z
-DTEND:20251202T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261202T090000Z
+DTEND:20261202T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:e47a8294-4deb-4c3c-98d2-b1d842c098a8
+UID:2f14a7fd-9701-48f1-abd0-c372069632cc
 SEQUENCE:13
-DTSTAMP:20251217T184604Z
-DTSTART:20251203T090000Z
-DTEND:20251203T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261203T090000Z
+DTEND:20261203T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:4ca05b99-42ab-447b-94ee-ee2f768d0c29
+UID:61d9416e-e0b2-454d-9886-7e0fc1f44e7f
 SEQUENCE:14
-DTSTAMP:20251217T184604Z
-DTSTART:20251204T090000Z
-DTEND:20251204T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261204T090000Z
+DTEND:20261204T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:50a8d159-d88d-48ac-8db0-5d78c74a7809
+UID:0ad6c9d9-7cc3-4059-9a76-e9e4f31073d3
 SEQUENCE:15
-DTSTAMP:20251217T184604Z
-DTSTART:20251205T090000Z
-DTEND:20251205T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T090000Z
+DTEND:20261205T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:a11aad70-e930-4d4d-8a52-a4dbc7214246
+UID:5cb1efe5-d79b-4268-a63a-20b343888ea4
 SEQUENCE:16
-DTSTAMP:20251217T184604Z
-DTSTART:20251206T090000Z
-DTEND:20251206T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T100000Z
+DTEND:20261206T180000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:44c64ba5-820c-4b7a-958d-e8aa8acf5369
+UID:cfa1609a-8b00-4d2f-982e-8543bb6db30b
 SEQUENCE:17
-DTSTAMP:20251217T184604Z
-DTSTART:20251207T100000Z
-DTEND:20251207T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261207T090000Z
+DTEND:20261207T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:1fe766bf-e342-49d0-9fdc-acab964ca15e
+UID:33fe88e0-007d-453f-a5f4-287b4dbff093
 SEQUENCE:18
-DTSTAMP:20251217T184604Z
-DTSTART:20251208T090000Z
-DTEND:20251208T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261208T090000Z
+DTEND:20261208T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:886723fa-05ab-4d20-b9a3-a14373ec5b35
+UID:ea2551b3-699d-49b4-a26f-d6fe2bc6ee1f
 SEQUENCE:19
-DTSTAMP:20251217T184604Z
-DTSTART:20251209T090000Z
-DTEND:20251209T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261209T090000Z
+DTEND:20261209T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:cea5e13b-1296-43f8-84ac-a78c103e2b84
+UID:16af9fed-1d6d-4a52-93f4-337c5ecb2d40
 SEQUENCE:20
-DTSTAMP:20251217T184604Z
-DTSTART:20251210T090000Z
-DTEND:20251210T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261210T090000Z
+DTEND:20261210T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:09e34ef0-74d5-4410-9747-69c82cab447e
+UID:0a94bc88-9d21-4b88-b6d6-07d2dadece33
 SEQUENCE:21
-DTSTAMP:20251217T184604Z
-DTSTART:20251211T090000Z
-DTEND:20251211T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T090000Z
+DTEND:20261211T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:9e52e6c7-2f51-4651-8d59-3372ae3abc57
+UID:fe054471-e98c-46ac-9e1e-1ac84ce56172
 SEQUENCE:22
-DTSTAMP:20251217T184604Z
-DTSTART:20251212T090000Z
-DTEND:20251212T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T090000Z
+DTEND:20261212T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:157b08f1-4847-4670-833b-d371aeef2a5b
+UID:9fc08423-0263-4da3-b574-a4c026c23c7a
 SEQUENCE:23
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T090000Z
-DTEND:20251213T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T100000Z
+DTEND:20261213T180000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:4915bd2c-3b73-4747-b645-43a63aea2fb9
+UID:e7a69cc6-2ddb-4fed-bbad-3a7244cd43b2
 SEQUENCE:24
-DTSTAMP:20251217T184604Z
-DTSTART:20251214T100000Z
-DTEND:20251214T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261214T090000Z
+DTEND:20261214T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:b3fe51a4-e92c-4bbb-850c-98b203994443
+UID:ee36152e-f230-4281-a6a2-a471a4714c43
 SEQUENCE:25
-DTSTAMP:20251217T184604Z
-DTSTART:20251215T090000Z
-DTEND:20251215T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261215T090000Z
+DTEND:20261215T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:2c660725-ddf2-49ca-a058-033ea5bfa0b6
+UID:a4f5cad4-e8e2-44f3-87fa-dea1278d2b92
 SEQUENCE:26
-DTSTAMP:20251217T184604Z
-DTSTART:20251216T090000Z
-DTEND:20251216T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261216T090000Z
+DTEND:20261216T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:31f829f6-2e27-49cc-bb51-95f9cded91c0
+UID:8a92d83d-f1a3-4c70-965a-c52be6e3c3be
 SEQUENCE:27
-DTSTAMP:20251217T184604Z
-DTSTART:20251217T090000Z
-DTEND:20251217T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261217T090000Z
+DTEND:20261217T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:69add311-094a-4191-b41c-07a795df3bbc
+UID:5547bb07-86d7-44c0-af04-e220b78842f0
 SEQUENCE:28
-DTSTAMP:20251217T184604Z
-DTSTART:20251218T090000Z
-DTEND:20251218T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261218T090000Z
+DTEND:20261218T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:978a889f-e5af-4b67-86b0-79e07a123f0d
+UID:41027257-9a43-4247-b1c9-db7b0ad1dde2
 SEQUENCE:29
-DTSTAMP:20251217T184604Z
-DTSTART:20251219T090000Z
-DTEND:20251219T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261219T090000Z
+DTEND:20261219T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:7ee3111f-32bc-4271-b94e-a1d3e598d4f2
+UID:0492733d-8dfc-4891-b181-fce08ff22299
 SEQUENCE:30
-DTSTAMP:20251217T184604Z
-DTSTART:20251220T090000Z
-DTEND:20251220T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261220T100000Z
+DTEND:20261220T180000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:f9a35a94-f4c7-4d0e-a525-8681598bc952
+UID:934b0118-5709-4fb0-b05c-8c3707ba6ff6
 SEQUENCE:31
-DTSTAMP:20251217T184604Z
-DTSTART:20251221T100000Z
-DTEND:20251221T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261221T090000Z
+DTEND:20261221T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:4576047b-e2d9-4461-a4b5-f2cfbbce49af
+UID:39d48634-4b48-4358-948e-918d6c2eaa75
 SEQUENCE:32
-DTSTAMP:20251217T184604Z
-DTSTART:20251222T090000Z
-DTEND:20251222T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261222T090000Z
+DTEND:20261222T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:b32dc467-4686-4a21-9324-fa96a3887b12
+UID:69f4aada-9a77-44d5-987f-624b88c86828
 SEQUENCE:33
-DTSTAMP:20251217T184604Z
-DTSTART:20251223T090000Z
-DTEND:20251223T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261223T090000Z
+DTEND:20261223T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:2ee0841a-41d1-4fe6-8d08-f619e65d62b3
+UID:3787320a-682a-42cf-9444-e6a2c10e74f8
 SEQUENCE:34
-DTSTAMP:20251217T184604Z
-DTSTART:20251224T090000Z
-DTEND:20251224T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261224T090000Z
+DTEND:20261224T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:13d34203-0c02-4d70-af3e-2c8c16b17c8b
+UID:a00980c5-2c49-4f83-8228-1b110e736a42
 SEQUENCE:35
-DTSTAMP:20251217T184604Z
-DTSTART:20251225T090000Z
-DTEND:20251225T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261225T090000Z
+DTEND:20261225T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:9a76faa2-c347-4731-9aca-f05416159c7f
+UID:4f9e6773-9105-4e24-acd4-125e6d8ab36a
 SEQUENCE:36
-DTSTAMP:20251217T184604Z
-DTSTART:20251226T090000Z
-DTEND:20251226T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261226T090000Z
+DTEND:20261226T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:d2c61c45-5eb5-4b5c-bb5c-6ee540d11870
+UID:f1389f38-db1a-4a40-b4c0-88d8e16eb22f
 SEQUENCE:37
-DTSTAMP:20251217T184604Z
-DTSTART:20251227T090000Z
-DTEND:20251227T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261227T100000Z
+DTEND:20261227T180000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:faa52c12-e708-418e-880d-095793993bb1
+UID:41c55dd1-4739-4228-97c9-dbb5f887119b
 SEQUENCE:38
-DTSTAMP:20251217T184604Z
-DTSTART:20251228T100000Z
-DTEND:20251228T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261228T090000Z
+DTEND:20261228T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:46359f98-97f4-4c95-bcda-58e911df05e6
+UID:6074ff99-6586-4bfc-9122-f4876e8426d0
 SEQUENCE:39
-DTSTAMP:20251217T184604Z
-DTSTART:20251229T090000Z
-DTEND:20251229T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261229T090000Z
+DTEND:20261229T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:f4c2a992-fd63-4bed-8e96-37d6ce9b1197
+UID:f3a8c287-2f42-4c65-82fb-ea1cd36a4b73
 SEQUENCE:40
-DTSTAMP:20251217T184604Z
-DTSTART:20251230T090000Z
-DTEND:20251230T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261230T090000Z
+DTEND:20261230T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:4989a7c9-400d-4efa-9e2d-3acb37f423cc
+UID:03157115-246b-4df0-819c-97313e0cc495
 SEQUENCE:41
-DTSTAMP:20251217T184604Z
-DTSTART:20251231T090000Z
-DTEND:20251231T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261231T090000Z
+DTEND:20261231T190000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 BEGIN:VEVENT
-UID:8aed9612-ad95-4dca-87a3-568b4819a0e9
+UID:405d651d-95d7-451a-9010-57b4f77d16eb
 SEQUENCE:42
-DTSTAMP:20251217T184604Z
-DTSTART:20260101T090000Z
-DTEND:20260101T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20270101T090000Z
+DTEND:20270101T210000Z
 SUMMARY:Winterdorf Paunsdorf
 LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
-URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/news/wi
- nterdorf-mit-grosser-freiluft-eisbahn-winterrutsche-and-kinderattraktionen
- /132845
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:83768945-e3fd-4f2f-93b0-1bb35d263c8e
+SEQUENCE:43
+DTSTAMP:20261208T225105Z
+DTSTART:20270102T090000Z
+DTEND:20270102T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:122de3a8-4830-49a3-a15d-39a7eaa4a2e6
+SEQUENCE:44
+DTSTAMP:20261208T225105Z
+DTSTART:20270103T100000Z
+DTEND:20270103T180000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:11385e38-2069-405c-ac03-3ba01b20db66
+SEQUENCE:45
+DTSTAMP:20261208T225105Z
+DTSTART:20270104T090000Z
+DTEND:20270104T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:497c2a18-6838-4bb6-b633-8260f0ae17c3
+SEQUENCE:46
+DTSTAMP:20261208T225105Z
+DTSTART:20270105T090000Z
+DTEND:20270105T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:5082e454-5cf5-4d23-bcae-729a677ec075
+SEQUENCE:47
+DTSTAMP:20261208T225105Z
+DTSTART:20270106T090000Z
+DTEND:20270106T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:cee8b5b8-1e58-431b-922b-4ca60bc6fe92
+SEQUENCE:48
+DTSTAMP:20261208T225105Z
+DTSTART:20270107T090000Z
+DTEND:20270107T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:dcbe6317-851a-4482-9821-06e6ee1d1775
+SEQUENCE:49
+DTSTAMP:20261208T225105Z
+DTSTART:20270108T090000Z
+DTEND:20270108T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:881c1323-83d7-4352-a12a-24ef22a10a3f
+SEQUENCE:50
+DTSTAMP:20261208T225105Z
+DTSTART:20270109T090000Z
+DTEND:20270109T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:efd65363-3f0e-413c-a6bf-a5ceb4813ffc
+SEQUENCE:51
+DTSTAMP:20261208T225105Z
+DTSTART:20270110T100000Z
+DTEND:20270110T180000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:5c0a1f14-7789-4479-805a-7e7f3a54874a
+SEQUENCE:52
+DTSTAMP:20261208T225105Z
+DTSTART:20270111T090000Z
+DTEND:20270111T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:42568aa5-a913-4de6-a733-d04eb9740283
+SEQUENCE:53
+DTSTAMP:20261208T225105Z
+DTSTART:20270112T090000Z
+DTEND:20270112T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:2d3eef3a-28e7-408b-9a69-205112af286c
+SEQUENCE:54
+DTSTAMP:20261208T225105Z
+DTSTART:20270113T090000Z
+DTEND:20270113T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:550fad2f-bfe9-43df-bf48-5c45de73ebc3
+SEQUENCE:55
+DTSTAMP:20261208T225105Z
+DTSTART:20270114T090000Z
+DTEND:20270114T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:f114c42b-a81b-4af7-a23e-f94e60ba614f
+SEQUENCE:56
+DTSTAMP:20261208T225105Z
+DTSTART:20270115T090000Z
+DTEND:20270115T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:4fb16e03-731e-4154-a58c-38e51869606d
+SEQUENCE:57
+DTSTAMP:20261208T225105Z
+DTSTART:20270116T090000Z
+DTEND:20270116T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:990a1bfa-cbb4-4f21-8ef7-086ccbbd16c8
+SEQUENCE:58
+DTSTAMP:20261208T225105Z
+DTSTART:20270117T100000Z
+DTEND:20270117T180000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:659aeff4-8abb-424e-b8cf-33184a492f2c
+SEQUENCE:59
+DTSTAMP:20261208T225105Z
+DTSTART:20270118T090000Z
+DTEND:20270118T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:dfa71b8f-fb48-41ee-a68c-b8c9672f1ba4
+SEQUENCE:60
+DTSTAMP:20261208T225105Z
+DTSTART:20270119T090000Z
+DTEND:20270119T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:858895f9-a561-44dc-ac04-d5b53d98c0f7
+SEQUENCE:61
+DTSTAMP:20261208T225105Z
+DTSTART:20270120T090000Z
+DTEND:20270120T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:57879388-81dc-4b52-a2d5-24f3c81ebd6d
+SEQUENCE:62
+DTSTAMP:20261208T225105Z
+DTSTART:20270121T090000Z
+DTEND:20270121T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:1880eb5d-486a-4f6b-aedf-45d8ba519af2
+SEQUENCE:63
+DTSTAMP:20261208T225105Z
+DTSTART:20270122T090000Z
+DTEND:20270122T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:dd248b8d-f695-4a70-9b01-bb3d45edf13a
+SEQUENCE:64
+DTSTAMP:20261208T225105Z
+DTSTART:20270123T090000Z
+DTEND:20270123T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:7ae82e4c-f648-4c23-b9c5-baa14beb75f5
+SEQUENCE:65
+DTSTAMP:20261208T225105Z
+DTSTART:20270124T100000Z
+DTEND:20270124T180000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:8a457689-7549-4b3b-b81a-cb5ab482ce8f
+SEQUENCE:66
+DTSTAMP:20261208T225105Z
+DTSTART:20270125T090000Z
+DTEND:20270125T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:10fd98d3-43a0-4c97-b89e-7b2f95a9b3a4
+SEQUENCE:67
+DTSTAMP:20261208T225105Z
+DTSTART:20270126T090000Z
+DTEND:20270126T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:2090a548-0d50-4bd4-86ca-7a3113551354
+SEQUENCE:68
+DTSTAMP:20261208T225105Z
+DTSTART:20270127T090000Z
+DTEND:20270127T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:35913490-c03b-49c1-a492-9d3a00696cdf
+SEQUENCE:69
+DTSTAMP:20261208T225105Z
+DTSTART:20270128T090000Z
+DTEND:20270128T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:97f1d7e1-a2db-47b8-9735-304f3700d947
+SEQUENCE:70
+DTSTAMP:20261208T225105Z
+DTSTART:20270129T090000Z
+DTEND:20270129T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:661da71b-44c9-420e-b4e2-40e504c61330
+SEQUENCE:71
+DTSTAMP:20261208T225105Z
+DTSTART:20270130T090000Z
+DTEND:20270130T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:c6b6b856-1589-4718-8f2f-abddc3ad4875
+SEQUENCE:72
+DTSTAMP:20261208T225105Z
+DTSTART:20270131T100000Z
+DTEND:20270131T180000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:60246c8b-8148-40b6-a1a9-62ec665353b0
+SEQUENCE:73
+DTSTAMP:20261208T225105Z
+DTSTART:20270201T090000Z
+DTEND:20270201T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:823ea722-cc80-40c4-b810-dcf6549a20db
+SEQUENCE:74
+DTSTAMP:20261208T225105Z
+DTSTART:20270202T090000Z
+DTEND:20270202T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:14c46e3d-81ab-4f5f-b0ca-e844ae411dd7
+SEQUENCE:75
+DTSTAMP:20261208T225105Z
+DTSTART:20270203T090000Z
+DTEND:20270203T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:c1d377bf-64a7-4698-a6e3-e212fbd25f76
+SEQUENCE:76
+DTSTAMP:20261208T225105Z
+DTSTART:20270204T090000Z
+DTEND:20270204T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:42a9dba0-f3ee-4aee-b021-01ce07fd30e4
+SEQUENCE:77
+DTSTAMP:20261208T225105Z
+DTSTART:20270205T090000Z
+DTEND:20270205T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:93aa3e8f-017b-410e-81e6-60749dc3a9dc
+SEQUENCE:78
+DTSTAMP:20261208T225105Z
+DTSTART:20270206T090000Z
+DTEND:20270206T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:edb46a44-f2de-48ab-8591-7ac6e1342325
+SEQUENCE:79
+DTSTAMP:20261208T225105Z
+DTSTART:20270207T100000Z
+DTEND:20270207T180000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:874fba5c-3b14-473f-9798-87b25585cdb1
+SEQUENCE:80
+DTSTAMP:20261208T225105Z
+DTSTART:20270208T090000Z
+DTEND:20270208T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:8130f7c0-3fde-4837-a479-a53e1cf046f3
+SEQUENCE:81
+DTSTAMP:20261208T225105Z
+DTSTART:20270209T090000Z
+DTEND:20270209T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:7dd3cd3d-d371-4dc2-8c9c-c2af67e52c3c
+SEQUENCE:82
+DTSTAMP:20261208T225105Z
+DTSTART:20270210T090000Z
+DTEND:20270210T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:6e63b19a-362d-4e38-88cf-fb974c3918d6
+SEQUENCE:83
+DTSTAMP:20261208T225105Z
+DTSTART:20270211T090000Z
+DTEND:20270211T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:fe3d15d6-8e35-4c0c-9bc8-d1feecfee83e
+SEQUENCE:84
+DTSTAMP:20261208T225105Z
+DTSTART:20270212T090000Z
+DTEND:20270212T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:0e1d8fc7-e0d1-48da-b090-eae773ca87ac
+SEQUENCE:85
+DTSTAMP:20261208T225105Z
+DTSTART:20270213T090000Z
+DTEND:20270213T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:741fb7ce-325f-4455-a143-da9a452d11c8
+SEQUENCE:86
+DTSTAMP:20261208T225105Z
+DTSTART:20270214T100000Z
+DTEND:20270214T180000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:b5403ac1-2d94-4bb1-9b70-375d4dfc7fa2
+SEQUENCE:87
+DTSTAMP:20261208T225105Z
+DTSTART:20270215T090000Z
+DTEND:20270215T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:ed63e7dc-c0ae-4686-a432-ea69c3f50471
+SEQUENCE:88
+DTSTAMP:20261208T225105Z
+DTSTART:20270216T090000Z
+DTEND:20270216T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:7d16ffc0-57e6-4464-8dd5-7fc4ec981bc4
+SEQUENCE:89
+DTSTAMP:20261208T225105Z
+DTSTART:20270217T090000Z
+DTEND:20270217T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:2b38b749-5105-46f9-b89a-6e40a5a777d2
+SEQUENCE:90
+DTSTAMP:20261208T225105Z
+DTSTART:20270218T090000Z
+DTEND:20270218T190000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:58f7977a-bdbf-4337-9535-84968c34b7ca
+SEQUENCE:91
+DTSTAMP:20261208T225105Z
+DTSTART:20270219T090000Z
+DTEND:20270219T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
+END:VEVENT
+BEGIN:VEVENT
+UID:84c3a342-2595-4cb3-aefc-c3fe4d92692a
+SEQUENCE:92
+DTSTAMP:20261208T225105Z
+DTSTART:20270220T090000Z
+DTEND:20270220T210000Z
+SUMMARY:Winterdorf Paunsdorf
+LOCATION:Paunsdorfer Allee 1\, 04329 Leipzig
+URL;VALUE=URI:https://www.westfield.com/de/germany/paunsdorfcenter/events/
+ pc-winterdorf/139987
 END:VEVENT
 END:VCALENDAR

@@ -5,25 +5,25 @@ METHOD:REQUEST
 NAME:10. Veganer Weihnachtsmarkt
 X-WR-CALNAME:10. Veganer Weihnachtsmarkt
 BEGIN:VEVENT
-UID:40699017-f4d8-497c-b8bf-9b2f1fd66f27
+UID:775b0d6b-4c18-48cb-85ad-0f48798e7c86
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251206T110000Z
-DTEND:20251206T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T110000Z
+DTEND:20261205T190000Z
 SUMMARY:10. Veganer Weihnachtsmarkt
 LOCATION:Aurelienstraße 54\, 04177 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/gluehgarten-20251220-3
+ ventsingle/event/veganer-weihnachtsmarkt-philippus
 END:VEVENT
 BEGIN:VEVENT
-UID:e93168eb-0613-4b76-be5f-b619339d8307
+UID:23b8d531-6c2d-43d7-a1f9-458d59a870fd
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251207T110000Z
-DTEND:20251207T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T110000Z
+DTEND:20261206T190000Z
 SUMMARY:10. Veganer Weihnachtsmarkt
 LOCATION:Aurelienstraße 54\, 04177 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/gluehgarten-20251220-3
+ ventsingle/event/veganer-weihnachtsmarkt-philippus
 END:VEVENT
 END:VCALENDAR

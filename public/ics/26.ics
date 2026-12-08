@@ -5,36 +5,33 @@ METHOD:REQUEST
 NAME:Weihnachtsmarkt Markkleeberg
 X-WR-CALNAME:Weihnachtsmarkt Markkleeberg
 BEGIN:VEVENT
-UID:61d162de-ae52-48d7-8cc5-afccda73b6d8
+UID:00bf083c-b039-4d67-b4c7-155b84f638ad
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251212T160000Z
-DTEND:20251212T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T160000Z
+DTEND:20261211T210000Z
 SUMMARY:Weihnachtsmarkt Markkleeberg
 LOCATION:Rathausplatz\, 04416 Markkleeberg
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-rund-ums-eis
+URL;VALUE=URI:https://weihnachtsmarkt-rund-ums-eis.jimdosite.com
 END:VEVENT
 BEGIN:VEVENT
-UID:1d23bb84-decb-4ed2-9442-e26f772bfa5a
+UID:f5f195cd-5bbf-4da0-853d-fc0d78182a5d
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T110000Z
-DTEND:20251213T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T110000Z
+DTEND:20261212T210000Z
 SUMMARY:Weihnachtsmarkt Markkleeberg
 LOCATION:Rathausplatz\, 04416 Markkleeberg
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-rund-ums-eis
+URL;VALUE=URI:https://weihnachtsmarkt-rund-ums-eis.jimdosite.com
 END:VEVENT
 BEGIN:VEVENT
-UID:9560594c-e37a-4c15-8d51-d4c3cee84fc8
+UID:b5ddb8cf-679c-4b6c-97a3-eef223d58d87
 SEQUENCE:2
-DTSTAMP:20251217T184604Z
-DTSTART:20251214T110000Z
-DTEND:20251214T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T110000Z
+DTEND:20261213T170000Z
 SUMMARY:Weihnachtsmarkt Markkleeberg
 LOCATION:Rathausplatz\, 04416 Markkleeberg
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-rund-ums-eis
+URL;VALUE=URI:https://weihnachtsmarkt-rund-ums-eis.jimdosite.com
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:biocity Leipzig
 X-WR-CALNAME:biocity Leipzig
 BEGIN:VEVENT
-UID:2319618a-8960-4353-bc7f-8b3c755ff57f
+UID:dbcfc4e5-2342-4815-b3ab-b65ddf2f8c0a
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251202T110000Z
-DTEND:20251202T143000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261202T150000Z
+DTEND:20261202T180000Z
 SUMMARY:biocity Leipzig
 LOCATION:Deutscher Platz 5\, 04103 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-in-der-bio-city
+URL;VALUE=URI:https://www.biocity-campus.com/2-12-im-atrium-after-work-glu
+ ehwein-treff/
 END:VEVENT
 END:VCALENDAR

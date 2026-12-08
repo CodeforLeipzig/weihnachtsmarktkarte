@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Weihnachtsmarkt Barockschloss Störmthal
+X-WR-CALNAME:Weihnachtsmarkt Barockschloss Störmthal
+BEGIN:VEVENT
+UID:eaada4c0-46c1-40f4-8662-efb133b8b03a
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T100000Z
+DTEND:20261206T225900Z
+SUMMARY:Weihnachtsmarkt Barockschloss Störmthal
+LOCATION:Rosengang 3\, 04463 Großpösna
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/weihnachtsmarkt-3
+END:VEVENT
+END:VCALENDAR

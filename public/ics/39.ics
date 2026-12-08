@@ -5,36 +5,39 @@ METHOD:REQUEST
 NAME:Weihnachtsmarkt Schloss Machern
 X-WR-CALNAME:Weihnachtsmarkt Schloss Machern
 BEGIN:VEVENT
-UID:bff78b06-6382-4ac3-8fb0-b6a5e4f55a7f
+UID:f806ea43-b39d-4842-8d8d-7c8a57dabb09
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251212T170000Z
-DTEND:20251212T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T170000Z
+DTEND:20261211T210000Z
 SUMMARY:Weihnachtsmarkt Schloss Machern
 LOCATION:Schloßplatz 1\, 04827 Machern
-URL;VALUE=URI:https://www.gemeinde-machern.de/regional/veranstaltungen/mac
- herner-weihnachtsmarkt-900000568-27400.html
+URL;VALUE=URI:https://www.gemeinde-machern.de/regional/veranstaltungen/wei
+ hnachtsmarkt-machern-3-adventswochenende-vom-11-bis-13-dezember-2026-90000
+ 0695-27400.html
 END:VEVENT
 BEGIN:VEVENT
-UID:fa664ebc-49d9-455c-b89e-4f15f43670e7
+UID:ca4031cf-748e-4d9c-b42b-8d44781c7540
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T130000Z
-DTEND:20251213T210000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T130000Z
+DTEND:20261212T210000Z
 SUMMARY:Weihnachtsmarkt Schloss Machern
 LOCATION:Schloßplatz 1\, 04827 Machern
-URL;VALUE=URI:https://www.gemeinde-machern.de/regional/veranstaltungen/mac
- herner-weihnachtsmarkt-900000568-27400.html
+URL;VALUE=URI:https://www.gemeinde-machern.de/regional/veranstaltungen/wei
+ hnachtsmarkt-machern-3-adventswochenende-vom-11-bis-13-dezember-2026-90000
+ 0695-27400.html
 END:VEVENT
 BEGIN:VEVENT
-UID:d9045979-7c01-40f6-a350-11ec9be8505a
+UID:9b0f5d23-f52d-4385-a4cb-01b97ba5c011
 SEQUENCE:2
-DTSTAMP:20251217T184604Z
-DTSTART:20251214T130000Z
-DTEND:20251214T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T130000Z
+DTEND:20261213T190000Z
 SUMMARY:Weihnachtsmarkt Schloss Machern
 LOCATION:Schloßplatz 1\, 04827 Machern
-URL;VALUE=URI:https://www.gemeinde-machern.de/regional/veranstaltungen/mac
- herner-weihnachtsmarkt-900000568-27400.html
+URL;VALUE=URI:https://www.gemeinde-machern.de/regional/veranstaltungen/wei
+ hnachtsmarkt-machern-3-adventswochenende-vom-11-bis-13-dezember-2026-90000
+ 0695-27400.html
 END:VEVENT
 END:VCALENDAR

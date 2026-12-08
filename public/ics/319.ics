@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Winter Wonderland / Tag der offenen Tür
+X-WR-CALNAME:Winter Wonderland / Tag der offenen Tür
+BEGIN:VEVENT
+UID:02a5b3b3-12cf-4a2e-ad6c-ad6a7353d67e
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T130000Z
+DTEND:20261212T225900Z
+SUMMARY:Winter Wonderland / Tag der offenen Tür
+LOCATION:Abtnaundorfer Str. 50a\, 04347 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/winter-wonderland-tag-der-offenen-tuer
+END:VEVENT
+END:VCALENDAR

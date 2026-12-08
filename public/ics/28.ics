@@ -5,14 +5,13 @@ METHOD:REQUEST
 NAME:Weihnachtsmarkt im Miltitzer Park
 X-WR-CALNAME:Weihnachtsmarkt im Miltitzer Park
 BEGIN:VEVENT
-UID:70f7f5d4-298f-4207-b927-e025f37fc9fd
+UID:e484c999-cc3b-4ea8-8d93-577c1acbc8d2
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T140000Z
-DTEND:20251129T225900Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T140000Z
+DTEND:20261128T225900Z
 SUMMARY:Weihnachtsmarkt im Miltitzer Park
 LOCATION:Geschwister-Scholl-Str. 8a\, 04205 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-10
+URL;VALUE=URI:https://www.heimatverein-miltitz.de/
 END:VEVENT
 END:VCALENDAR

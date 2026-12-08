@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:Adventsmarkt in Versöhnungskirche
 X-WR-CALNAME:Adventsmarkt in Versöhnungskirche
 BEGIN:VEVENT
-UID:e546ac97-086c-4f19-a3f6-4d8fe070589e
+UID:2fc14138-f7bb-434a-b58b-5ffca0b6bfdf
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T140000Z
-DTEND:20251129T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T143000Z
+DTEND:20261128T170000Z
 SUMMARY:Adventsmarkt in Versöhnungskirche
 LOCATION:Franz-Mehring-Straße 44\, 04157 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/adventsmarkt-1
+URL;VALUE=URI:https://versoehnungs-gemeinde.de/aktuelles/gottesdienste-adv
+ ent-und-weihnachten
 END:VEVENT
 END:VCALENDAR

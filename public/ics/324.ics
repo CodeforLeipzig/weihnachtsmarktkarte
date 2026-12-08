@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Weihnachten in Reudnitz
+X-WR-CALNAME:Weihnachten in Reudnitz
+BEGIN:VEVENT
+UID:44dd5b81-de9c-4d72-905a-097db11f5567
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T130000Z
+DTEND:20261206T225900Z
+SUMMARY:Weihnachten in Reudnitz
+LOCATION:Reichpietschstr.\, 04317 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/weihnachten-in-reudnitz
+END:VEVENT
+END:VCALENDAR

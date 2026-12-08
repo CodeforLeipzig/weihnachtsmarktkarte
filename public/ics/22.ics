@@ -2,17 +2,17 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//sebbo.net//ical-generator//EN
 METHOD:REQUEST
-NAME:WeihnARTsmarkt
-X-WR-CALNAME:WeihnARTsmarkt
+NAME:Winterfest
+X-WR-CALNAME:Winterfest
 BEGIN:VEVENT
-UID:a3450788-e43c-4b24-b964-97d9a1729efc
+UID:1c8d1ffb-1aa9-4fbc-9ed7-38dfc437a6f8
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T100000Z
-DTEND:20251129T225900Z
-SUMMARY:WeihnARTsmarkt
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T130000Z
+DTEND:20261128T190000Z
+SUMMARY:Winterfest
 LOCATION:Lindenthaler Straße 61-65\, 04129 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnartsmarkt
+URL;VALUE=URI:https://makerspace-leipzig.de/veranstaltung/am/28_11_2026_Wi
+ nterfest
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Adventsmarkt Kirche Altscherbitz
+X-WR-CALNAME:Adventsmarkt Kirche Altscherbitz
+BEGIN:VEVENT
+UID:7ea763e8-ab4a-4c02-8be6-ae4165425549
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T130000Z
+DTEND:20261128T170000Z
+SUMMARY:Adventsmarkt Kirche Altscherbitz
+LOCATION:Leipziger Straße 65\, 04435 Schkeuditz
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/adventsmarkt-mit-adventskonzert-mit-dem-hallischen-kammer
+ chor-sequenz
+END:VEVENT
+END:VCALENDAR

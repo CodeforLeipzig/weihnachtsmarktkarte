@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Weihnachtsmarkt Sportplatz Großlehna
+X-WR-CALNAME:Weihnachtsmarkt Sportplatz Großlehna
+BEGIN:VEVENT
+UID:641c0e98-cbb5-42a2-9dce-31e5024a08ab
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T150000Z
+DTEND:20261211T225900Z
+SUMMARY:Weihnachtsmarkt Sportplatz Großlehna
+LOCATION:Sportplatz Großlehna\, 04420 Markranstädt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/weihnachtsmarkt-13-20261211
+END:VEVENT
+BEGIN:VEVENT
+UID:840775c5-2b84-4126-b31d-018c15a25379
+SEQUENCE:1
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T140000Z
+DTEND:20261212T225900Z
+SUMMARY:Weihnachtsmarkt Sportplatz Großlehna
+LOCATION:Sportplatz Großlehna\, 04420 Markranstädt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/weihnachtsmarkt-13-20261211
+END:VEVENT
+END:VCALENDAR

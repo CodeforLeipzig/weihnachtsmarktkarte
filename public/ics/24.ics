@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:Weihnachtsmarkt Schönefeld
 X-WR-CALNAME:Weihnachtsmarkt Schönefeld
 BEGIN:VEVENT
-UID:cb355f32-c871-4e11-92e2-5accec0ac0cb
+UID:45cc506a-caee-4269-a163-ef8a35bce4b6
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T100000Z
-DTEND:20251130T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T100000Z
+DTEND:20261129T170000Z
 SUMMARY:Weihnachtsmarkt Schönefeld
 LOCATION:Zeumerstraße 1\, 04347 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-2025-am-schloss-schoenefeld
+URL;VALUE=URI:https://verein.schloss-schoenefeld.de/2026/11/06/weihnachtsm
+ arkt-2026-schloss-schoenefeld-vorab-information/
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:Viktorianischer Weihnachtsmarkt
 X-WR-CALNAME:Viktorianischer Weihnachtsmarkt
 BEGIN:VEVENT
-UID:3ce3ad5b-c591-46a5-948c-760745b43313
+UID:1edf0bf8-b72d-4927-98ce-45be88f4bff0
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251206T120000Z
-DTEND:20251206T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T120000Z
+DTEND:20261205T170000Z
 SUMMARY:Viktorianischer Weihnachtsmarkt
 LOCATION:Zum Biedermeierstrand\, 04435 Schkeuditz
-URL;VALUE=URI:https://biedermeierstrand.de/a-victorian-christmas-br-6-12-2
- 025-ab-13-uhr/
+URL;VALUE=URI:https://biedermeierstrand.de/a-victorian-christmas05-12-2026
+ -ab-13-uhr/
 END:VEVENT
 END:VCALENDAR

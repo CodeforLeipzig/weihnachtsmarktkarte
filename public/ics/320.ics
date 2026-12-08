@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:Weihnachtsmarkt Buchenweg Markranstädt
+X-WR-CALNAME:Weihnachtsmarkt Buchenweg Markranstädt
+BEGIN:VEVENT
+UID:8b4ecc71-99e9-40af-8d7e-008c0cb5525a
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T150000Z
+DTEND:20261212T225900Z
+SUMMARY:Weihnachtsmarkt Buchenweg Markranstädt
+LOCATION:Buchenweg\, 04420 Markranstädt
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/weihnachtsmarkt-14
+END:VEVENT
+END:VCALENDAR

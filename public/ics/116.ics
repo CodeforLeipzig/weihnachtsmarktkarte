@@ -5,14 +5,15 @@ METHOD:REQUEST
 NAME:Solidarischer Wintermarkt
 X-WR-CALNAME:Solidarischer Wintermarkt
 BEGIN:VEVENT
-UID:11870c46-bf76-453c-8885-4b6fa32ac87e
+UID:c3cb630e-47ba-490a-b121-820cf3335e64
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251217T150000Z
-DTEND:20251217T200000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261219T130000Z
+DTEND:20261219T190000Z
 SUMMARY:Solidarischer Wintermarkt
-LOCATION:Riemannstraße 8 nahe Bayrischer Platz\, 04107 Leipzig
-URL;VALUE=URI:https://www.die-linke-in-leipzig.de/termine/termine/detail/n
- ews/solidarischer-wintermarkt/
+LOCATION:Bühne im Lene Voigt Park (Reichpietschstraße 31)\, 04107 Leipz
+ ig
+URL;VALUE=URI:https://www.die-linke-in-leipzig.de/termine/termine/news/sol
+ idaritaet-statt-sozialer-kaelte-mission-solidarische-bescherung-2026/
 END:VEVENT
 END:VCALENDAR

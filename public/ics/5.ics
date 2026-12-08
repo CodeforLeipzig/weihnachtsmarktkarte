@@ -5,14 +5,13 @@ METHOD:REQUEST
 NAME:Adventsmarkt Kees'scher Park
 X-WR-CALNAME:Adventsmarkt Kees'scher Park
 BEGIN:VEVENT
-UID:7c8d6f83-07d7-4500-887d-cfc847572612
+UID:652e3d59-c4c1-4f87-9680-04e8993ec7f2
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T100000Z
-DTEND:20251130T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T100000Z
+DTEND:20261129T170000Z
 SUMMARY:Adventsmarkt Kees'scher Park
 LOCATION:Kees'scher Park 1\, 04416 Markkleeberg
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/advent-im-park
+URL;VALUE=URI:https://www.brotundkees.de/advent-im-park/
 END:VEVENT
 END:VCALENDAR

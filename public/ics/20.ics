@@ -5,58 +5,63 @@ METHOD:REQUEST
 NAME:Gohliser Schlösschen - Weihnachtsduft und Lichterglanz
 X-WR-CALNAME:Gohliser Schlösschen - Weihnachtsduft und Lichterglanz
 BEGIN:VEVENT
-UID:3cf287c6-ad90-49d1-8f7c-a7ca6f9db69e
+UID:787b8794-edb1-45d3-851c-6252378bc0f2
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251126T140000Z
-DTEND:20251126T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261125T140000Z
+DTEND:20261125T180000Z
 SUMMARY:Gohliser Schlösschen - Weihnachtsduft und Lichterglanz
 LOCATION:Menckestraße 23\, 04155 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsduft-und-lichterglanz-1-20251217-3
+ ventsingle/event/weihnachtsduft-und-lichterglanz-eroeffnungsfeier-weihnach
+ ten-fuer-alle
 END:VEVENT
 BEGIN:VEVENT
-UID:2ca9c3ee-2486-459f-aa5e-2427f655e67c
+UID:f85f3e79-9ad4-4d6b-86a6-ccaeffdc2326
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251127T140000Z
-DTEND:20251127T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261126T140000Z
+DTEND:20261126T180000Z
 SUMMARY:Gohliser Schlösschen - Weihnachtsduft und Lichterglanz
 LOCATION:Menckestraße 23\, 04155 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsduft-und-lichterglanz-1-20251217-3
+ ventsingle/event/weihnachtsduft-und-lichterglanz-eroeffnungsfeier-weihnach
+ ten-fuer-alle
 END:VEVENT
 BEGIN:VEVENT
-UID:0ec4a80e-e781-4180-b95c-d27df6fa7d3c
+UID:464262ab-2d99-489b-99ca-77e804f04809
 SEQUENCE:2
-DTSTAMP:20251217T184604Z
-DTSTART:20251128T140000Z
-DTEND:20251128T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261127T140000Z
+DTEND:20261127T180000Z
 SUMMARY:Gohliser Schlösschen - Weihnachtsduft und Lichterglanz
 LOCATION:Menckestraße 23\, 04155 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsduft-und-lichterglanz-1-20251217-3
+ ventsingle/event/weihnachtsduft-und-lichterglanz-eroeffnungsfeier-weihnach
+ ten-fuer-alle
 END:VEVENT
 BEGIN:VEVENT
-UID:553d176d-f715-47a1-b42a-11bafd9226ca
+UID:51db57ce-d835-4ebe-a95f-cf748c6ec630
 SEQUENCE:3
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T140000Z
-DTEND:20251129T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T140000Z
+DTEND:20261128T180000Z
 SUMMARY:Gohliser Schlösschen - Weihnachtsduft und Lichterglanz
 LOCATION:Menckestraße 23\, 04155 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsduft-und-lichterglanz-1-20251217-3
+ ventsingle/event/weihnachtsduft-und-lichterglanz-eroeffnungsfeier-weihnach
+ ten-fuer-alle
 END:VEVENT
 BEGIN:VEVENT
-UID:7d17982b-5a03-48e9-819f-99fd44465df9
+UID:e6644e1f-66dd-4f34-b07a-16199a4a86d5
 SEQUENCE:4
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T110000Z
-DTEND:20251130T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T110000Z
+DTEND:20261129T170000Z
 SUMMARY:Gohliser Schlösschen - Weihnachtsduft und Lichterglanz
 LOCATION:Menckestraße 23\, 04155 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsduft-und-lichterglanz-1-20251217-3
+ ventsingle/event/weihnachtsduft-und-lichterglanz-eroeffnungsfeier-weihnach
+ ten-fuer-alle
 END:VEVENT
 END:VCALENDAR

@@ -5,27 +5,25 @@ METHOD:REQUEST
 NAME:Weihnachtsmarkt auf der Feinkost
 X-WR-CALNAME:Weihnachtsmarkt auf der Feinkost
 BEGIN:VEVENT
-UID:56db49af-e686-4f1a-b2f7-09af99d74edc
+UID:f9076d4e-eeec-4468-a8a1-1cdc82aba8fb
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T100000Z
-DTEND:20251129T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T100000Z
+DTEND:20261128T190000Z
 SUMMARY:Weihnachtsmarkt auf der Feinkost
 LOCATION:Karl-Liebknecht-Straße 36\, 04275 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/lichterglanz-im-advent-der-weihnachtsmarkt-auf-der-feinko
- st-2025-7-20251220-3
+URL;VALUE=URI:https://feinkostgenossenschaft.de/events/weihnachtsmarkt-auf
+ -der-feinkost-9/
 END:VEVENT
 BEGIN:VEVENT
-UID:70424550-db9f-4744-9c84-91757a33eaf0
+UID:ab41af99-db4f-4158-9c8e-65b41d22af1a
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T100000Z
-DTEND:20251130T170000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T100000Z
+DTEND:20261129T170000Z
 SUMMARY:Weihnachtsmarkt auf der Feinkost
 LOCATION:Karl-Liebknecht-Straße 36\, 04275 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/lichterglanz-im-advent-der-weihnachtsmarkt-auf-der-feinko
- st-2025-7-20251220-3
+URL;VALUE=URI:https://feinkostgenossenschaft.de/events/weihnachtsmarkt-auf
+ -der-feinkost-9/
 END:VEVENT
 END:VCALENDAR

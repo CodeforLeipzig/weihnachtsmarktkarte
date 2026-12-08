@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+METHOD:REQUEST
+NAME:busy exe-mess
+X-WR-CALNAME:busy exe-mess
+BEGIN:VEVENT
+UID:b0c1039b-c45e-43d8-91c1-72cbdb7b8d6f
+SEQUENCE:0
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T130000Z
+DTEND:20261211T210000Z
+SUMMARY:busy exe-mess
+LOCATION:Karl-Liebknecht-Straße 22\, 04107 Leipzig
+URL;VALUE=URI:https://gegenleerstand.de/programm/busy-exe-mess-11-dezember
+END:VEVENT
+END:VCALENDAR

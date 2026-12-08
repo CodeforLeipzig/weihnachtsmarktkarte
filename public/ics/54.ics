@@ -5,14 +5,14 @@ METHOD:REQUEST
 NAME:Dark XMAS Markt in der Moritzbastei
 X-WR-CALNAME:Dark XMAS Markt in der Moritzbastei
 BEGIN:VEVENT
-UID:369f95c2-f3cc-4859-a216-84645a5b08a8
+UID:78d5aa4c-ca80-49be-8d53-6a1d13b5214c
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251214T120000Z
-DTEND:20251214T180000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T120000Z
+DTEND:20261206T180000Z
 SUMMARY:Dark XMAS Markt in der Moritzbastei
 LOCATION:Kurt-Masur-Platz 1\, 04109 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/dark-xmas-markt
+URL;VALUE=URI:https://www.moritzbastei.de/event/special/2024-12-15/dark-xm
+ as-markt-2024-2-2
 END:VEVENT
 END:VCALENDAR

@@ -5,377 +5,388 @@ METHOD:REQUEST
 NAME:Felsenkeller Weihnachtsmarkt
 X-WR-CALNAME:Felsenkeller Weihnachtsmarkt
 BEGIN:VEVENT
-UID:6e32dccc-8180-4679-9b0d-869eea07a230
+UID:943471c3-4f89-4205-b184-827a6236d401
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251127T140000Z
-DTEND:20251127T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261126T140000Z
+DTEND:20261126T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:f3055272-8ac2-4420-aa60-6f02efd200a2
+UID:68c78220-34d1-4ba8-baf5-29c2d36bc63c
 SEQUENCE:1
-DTSTAMP:20251217T184604Z
-DTSTART:20251128T140000Z
-DTEND:20251128T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261127T140000Z
+DTEND:20261127T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:804873d3-79fa-41a0-ae74-41ccb10441ce
+UID:6f131f37-c4ec-4e94-9042-8ff6c09ec373
 SEQUENCE:2
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T100000Z
-DTEND:20251129T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T100000Z
+DTEND:20261128T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:1ad51b98-18ae-4a4d-ab63-7c56eeda95b0
+UID:8a27742b-4181-40a8-93e6-1d40b16fc93d
 SEQUENCE:3
-DTSTAMP:20251217T184604Z
-DTSTART:20251130T100000Z
-DTEND:20251130T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261129T100000Z
+DTEND:20261129T190000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:a2ae1466-b747-497b-8809-c6661e6d0838
+UID:15c75862-f98b-4c62-bb59-50324835a0e0
 SEQUENCE:4
-DTSTAMP:20251217T184604Z
-DTSTART:20251201T140000Z
-DTEND:20251201T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261130T140000Z
+DTEND:20261130T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:75880b8b-0dd9-4eea-a9d7-01353730a11b
+UID:03063378-0e71-416f-b65e-31a267c10445
 SEQUENCE:5
-DTSTAMP:20251217T184604Z
-DTSTART:20251202T140000Z
-DTEND:20251202T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261201T140000Z
+DTEND:20261201T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:69277461-59e9-4957-972b-5814aa800fcb
+UID:1cb6a602-9ec8-4f4f-ac7f-907b8bb478a9
 SEQUENCE:6
-DTSTAMP:20251217T184604Z
-DTSTART:20251203T140000Z
-DTEND:20251203T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261202T140000Z
+DTEND:20261202T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:6b4e5f31-c8a6-497e-9f99-6b1dff54b5c7
+UID:d98720aa-991d-4173-b2e3-9fcd721710a7
 SEQUENCE:7
-DTSTAMP:20251217T184604Z
-DTSTART:20251204T140000Z
-DTEND:20251204T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261203T140000Z
+DTEND:20261203T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:b96f0c97-5270-425e-8409-9c7a1a9f83d2
+UID:c02d646b-b18e-4584-b951-ea7e3e1c1004
 SEQUENCE:8
-DTSTAMP:20251217T184604Z
-DTSTART:20251205T140000Z
-DTEND:20251205T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261204T140000Z
+DTEND:20261204T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:97e1e9b4-fdd7-4f53-99f1-ea17b195e93a
+UID:ed2558e1-f395-49f9-8d34-89eea5a1f0f2
 SEQUENCE:9
-DTSTAMP:20251217T184604Z
-DTSTART:20251206T100000Z
-DTEND:20251206T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261205T100000Z
+DTEND:20261205T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:a106c21a-64f8-454c-a22e-bf84e4ec0a95
+UID:9a4812bd-0a3c-4083-9285-61e4934aaf2f
 SEQUENCE:10
-DTSTAMP:20251217T184604Z
-DTSTART:20251207T100000Z
-DTEND:20251207T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261206T100000Z
+DTEND:20261206T190000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:f8c499e8-7c9c-4fe7-883f-44dc6fbaf23b
+UID:f5a61122-efd6-4127-896d-459758895aa6
 SEQUENCE:11
-DTSTAMP:20251217T184604Z
-DTSTART:20251208T140000Z
-DTEND:20251208T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261207T140000Z
+DTEND:20261207T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:0a03cb32-2117-47c7-a652-7698a229074e
+UID:ee94481c-b4b3-42aa-b2f8-728b4928b0c0
 SEQUENCE:12
-DTSTAMP:20251217T184604Z
-DTSTART:20251209T140000Z
-DTEND:20251209T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261208T140000Z
+DTEND:20261208T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:30cb83cc-11c5-4a62-bc62-c500252a52e2
+UID:3a055135-0360-4bc4-8ec4-c21aaf4fe762
 SEQUENCE:13
-DTSTAMP:20251217T184604Z
-DTSTART:20251210T140000Z
-DTEND:20251210T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261209T140000Z
+DTEND:20261209T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:5cd2125b-e303-4229-b870-19e53d2195b5
+UID:2ee76cc6-2d7b-47a0-b4c9-0be261cac587
 SEQUENCE:14
-DTSTAMP:20251217T184604Z
-DTSTART:20251211T140000Z
-DTEND:20251211T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261210T140000Z
+DTEND:20261210T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:0293426e-8ba7-46bf-be16-edf03e401358
+UID:af839c1c-86b2-4cc3-b6df-a3a0cdfd658d
 SEQUENCE:15
-DTSTAMP:20251217T184604Z
-DTSTART:20251212T140000Z
-DTEND:20251212T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261211T140000Z
+DTEND:20261211T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:62f26117-82e6-46a6-9be7-2686197588bd
+UID:f9165c46-78c0-468c-bcef-e49df51e3ebf
 SEQUENCE:16
-DTSTAMP:20251217T184604Z
-DTSTART:20251213T100000Z
-DTEND:20251213T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261212T100000Z
+DTEND:20261212T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:7c359baf-bbcc-4ee7-ad4c-813158fe4ed3
+UID:df4780ef-6536-47bc-9580-f38c2b9e1abb
 SEQUENCE:17
-DTSTAMP:20251217T184604Z
-DTSTART:20251214T100000Z
-DTEND:20251214T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261213T100000Z
+DTEND:20261213T190000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:0df5178f-aeeb-4908-9ccb-507239a85a15
+UID:1e15472c-c5db-4311-8006-cfb2edaada1c
 SEQUENCE:18
-DTSTAMP:20251217T184604Z
-DTSTART:20251215T140000Z
-DTEND:20251215T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261214T140000Z
+DTEND:20261214T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:dcfda1af-7331-4ab8-b0fc-602984439572
+UID:e3691c72-75f1-42ac-ad75-cbabd327885a
 SEQUENCE:19
-DTSTAMP:20251217T184604Z
-DTSTART:20251216T140000Z
-DTEND:20251216T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261215T140000Z
+DTEND:20261215T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:b5cf724d-6a31-41b6-980b-2a4f82ffb942
+UID:48d0ba94-c10a-45e8-b2c1-94c273cbe873
 SEQUENCE:20
-DTSTAMP:20251217T184604Z
-DTSTART:20251217T140000Z
-DTEND:20251217T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261216T140000Z
+DTEND:20261216T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:218623c2-c6d7-4cb5-8319-9e4a448806a7
+UID:27dd4cac-6095-45a9-a882-353b6f4dff8d
 SEQUENCE:21
-DTSTAMP:20251217T184604Z
-DTSTART:20251218T140000Z
-DTEND:20251218T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261217T140000Z
+DTEND:20261217T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:183699e2-8ae1-4f27-a527-7c8c0d040046
+UID:8d7c2886-4ce0-475e-a9d5-c6cac2b968a3
 SEQUENCE:22
-DTSTAMP:20251217T184604Z
-DTSTART:20251219T140000Z
-DTEND:20251219T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261218T140000Z
+DTEND:20261218T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:8d8ad500-ddb4-4b01-859c-45c7e866d418
+UID:8b76abd0-13b4-4e21-9811-282c1252eab8
 SEQUENCE:23
-DTSTAMP:20251217T184604Z
-DTSTART:20251220T100000Z
-DTEND:20251220T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261219T100000Z
+DTEND:20261219T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:798f0134-dc7e-4682-8a77-25f7b5fc6a18
+UID:1cc0aa70-64ec-4e96-8ad6-45cc5dc290ae
 SEQUENCE:24
-DTSTAMP:20251217T184604Z
-DTSTART:20251221T100000Z
-DTEND:20251221T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261220T100000Z
+DTEND:20261220T190000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:cbb4c2cc-faf6-46c7-a8b5-16478a70e0c0
+UID:db774895-d65b-4bf2-b43a-1eb0ad9ee51c
 SEQUENCE:25
-DTSTAMP:20251217T184604Z
-DTSTART:20251222T140000Z
-DTEND:20251222T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261221T140000Z
+DTEND:20261221T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:ce158424-9535-4ac5-82e2-09f32db8c868
+UID:fe217544-80d6-4ec7-9ff6-647eae919999
 SEQUENCE:26
-DTSTAMP:20251217T184604Z
-DTSTART:20251223T140000Z
-DTEND:20251223T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261222T140000Z
+DTEND:20261222T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:39bfc9b9-d5e8-4431-8083-9e3764cd5a87
+UID:eea83503-3037-4477-8018-5e1997f061ff
 SEQUENCE:27
-DTSTAMP:20251217T184604Z
-DTSTART:20251224T140000Z
-DTEND:20251224T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261223T140000Z
+DTEND:20261223T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:4aa69531-e921-4fb7-941e-254f19d1c273
+UID:526a3a9f-6f1d-4cc0-842c-6457addbe542
 SEQUENCE:28
-DTSTAMP:20251217T184604Z
-DTSTART:20251225T140000Z
-DTEND:20251225T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261224T140000Z
+DTEND:20261224T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:219bd799-5363-4b82-bd1b-087e84024764
+UID:4bd4d939-5e0a-4bf7-9604-18cb951ff3e7
 SEQUENCE:29
-DTSTAMP:20251217T184604Z
-DTSTART:20251226T140000Z
-DTEND:20251226T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261225T140000Z
+DTEND:20261225T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:ff90cacf-c5f1-4859-9019-620b7a9eb5cf
+UID:461c5dba-36f0-49c8-9afe-ae13803b4eef
 SEQUENCE:30
-DTSTAMP:20251217T184604Z
-DTSTART:20251227T100000Z
-DTEND:20251227T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261226T100000Z
+DTEND:20261226T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:f9270187-03a9-483d-8ace-d1bf20c361d8
+UID:23657a2d-5f3a-4f0e-8799-a256834b3087
 SEQUENCE:31
-DTSTAMP:20251217T184604Z
-DTSTART:20251228T100000Z
-DTEND:20251228T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261227T100000Z
+DTEND:20261227T190000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:6ac50fa0-cf9e-488d-be4b-954aa1273fbd
+UID:904abba8-8934-424b-9cb9-8812bf8db203
 SEQUENCE:32
-DTSTAMP:20251217T184604Z
-DTSTART:20251229T140000Z
-DTEND:20251229T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261228T140000Z
+DTEND:20261228T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 BEGIN:VEVENT
-UID:dd633b67-e574-4a59-b0ff-4764bafae0d2
+UID:f56684c4-5777-453d-85d4-b42d97ed656e
 SEQUENCE:33
-DTSTAMP:20251217T184604Z
-DTSTART:20251230T140000Z
-DTEND:20251230T203000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261229T140000Z
+DTEND:20261229T203000Z
 SUMMARY:Felsenkeller Weihnachtsmarkt
 LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
 URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/felsenkeller-weihnachtsmarkt-2025
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb232cd-4003-4365-a5ae-18010aa72253
+SEQUENCE:34
+DTSTAMP:20261208T225105Z
+DTSTART:20261230T140000Z
+DTEND:20261230T203000Z
+SUMMARY:Felsenkeller Weihnachtsmarkt
+LOCATION:Karl-Heine-Straße 32\, 04229 Leipzig
+URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
+ ventsingle/event/felsenkeller-weihnachtsmarkt-2026-20261126
 END:VEVENT
 END:VCALENDAR

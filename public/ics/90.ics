@@ -5,14 +5,13 @@ METHOD:REQUEST
 NAME:Weihnachtsmarkt Böhlitz-Ehrenberg
 X-WR-CALNAME:Weihnachtsmarkt Böhlitz-Ehrenberg
 BEGIN:VEVENT
-UID:7f3cdc63-0f3e-4768-855e-493994038873
+UID:839f7733-192b-40bf-beca-08523860b21c
 SEQUENCE:0
-DTSTAMP:20251217T184604Z
-DTSTART:20251129T130000Z
-DTEND:20251129T190000Z
+DTSTAMP:20261208T225105Z
+DTSTART:20261128T130000Z
+DTEND:20261128T180000Z
 SUMMARY:Weihnachtsmarkt Böhlitz-Ehrenberg
 LOCATION:Schönauer Landstraße 2A\, 04178 Leipzig
-URL;VALUE=URI:https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/e
- ventsingle/event/weihnachtsmarkt-boehlitz-ehrenberg-2
+URL;VALUE=URI:https://www.facebook.com/weihnachtsmarkt.BE/
 END:VEVENT
 END:VCALENDAR
