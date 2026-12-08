@@ -133,6 +133,23 @@
     "type": "feature",
     "properties": {
       "name": "Feinkost",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-1-20261212-2",
+      "street": "Karl-Liebknecht-Straße 36",
+      "zipcode": "04107",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.372920115922552,
+        51.32638005
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "Feinkost",
       "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsmarkt-1-20261205-1",
       "street": "Karl-Liebknecht-Straße 36",
       "zipcode": "04107",
@@ -698,6 +715,23 @@
       "coordinates": [
         12.3879410063287,
         51.288879550000004
+      ]
+    }
+  },
+  {
+    "type": "feature",
+    "properties": {
+      "name": "ASB - Am Sonnenpark",
+      "url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/eventsingle/event/weihnachtsnachmittag-im-sonnenpark",
+      "street": "Mattheuerbogen 6",
+      "zipcode": "04289",
+      "city": "Leipzig"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.4338829,
+        51.2997655
       ]
     }
   },
